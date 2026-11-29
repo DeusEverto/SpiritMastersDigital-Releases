@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.57",
+  "latest_version": "0.2.58",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0002-0.2.57",
-      "version": "0.2.57",
-      "file": "0002-0.2.57.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.57/0002-0.2.57.pck",
-      "sha256": "4144b2efeaef823dd2515fdfed0e0e8545250bc3553eb0be56a0c3b429c244fd",
-      "size": 182835948,
+      "id": "0003-0.2.58",
+      "version": "0.2.58",
+      "file": "0003-0.2.58.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.58/0003-0.2.58.pck",
+      "sha256": "25435edbabc02afd8cff20065679eefd0cdd6d7e334ecf6d2586c6e66f173725",
+      "size": 212722860,
       "notes": ""
     }
   ],
@@ -147,6 +147,11 @@
       "version": "0.2.57",
       "text": "Update 0.2.57: The Cosmetics Refresh\nNew hand-painted playmats and sleeves, remade cosmetics across the board, and a smoother friends chat.\n\n=== LOOKS | New playmats | art: Butterfly Dragon\n- **New mats:** Sakura Blossom, Bushes Watching, Molten Obsidian, Void Fracture, Emerald Marble, Water Ripples and Ancient Rune Tiles\n- Blood Moon, Astral Void, Frost Cavern, Blue: Tides, Green: Wildwood, Black: Shroud, Colorless: Prism and Lightspeed are **repainted**; you keep any you own\n- The paintings **move**: water ripples, stars twinkle, magma glows, sakura petals drift down, and the eyes in the bushes blink\n- Every mat now brings **matching zones and zone labels**\n\n=== LOOKS | Sleeves and deck boxes | art: Black Magicat\n- **Radiant Burst** sleeves in all six colours, and a repainted **Blood Moon** sleeve\n- All **deck boxes** remade, in three shapes (tall flip-top, treasure chest, crate), with **5 new boxes**\n- Deck box lids now swing open in 3D when you hover a deck\n\n=== LOOKS | Board cosmetics | art: Dancing Cat\n- **Zone styles** give your Leader its own stage: a rune disc, a tree stump, a portal, a flame and more\n- **NRG cells** remade: glass capsules, cut gems, carved runestones, steel blades, halos and gilded plates\n- **Avatar frames** and the original **profile backgrounds** repainted\n- New companions: **Dancing Cat** and **Cotton Candy Magician Girl**; companions sit by the NRG meter\n\n=== CHANGES | The board | art: Lumi, Beloved by Winter\n- The Leader and Void sit lower and the deck and graveyard moved down to make room\n- Player names sit in the board's corners; the Leader shows HP, NRG and ATK only\n- The opening Leader flip no longer dips into the table\n\n=== ONLINE | Friends and chat | art: Angel Dog\n- Messages **group together**, with a time under each group and dividers between days\n- Short messages no longer break in the middle of a word\n- **Quick replies** in an empty chat: Hi!, GG!, Rematch?\n- Report a single message by hovering over it\n\n=== FIXES | Fixes | art: Pyrelite Mage\n- An attack whose target was destroyed before damage now just ends; you're no longer asked to block\n- Old saves listing Nature's Rejoice load Circle of Life again\n- Optional triggers are chosen before you order the Pile\n- Roguelike Tuning and Leader page fixes\n\n=== ONLINE | Friends appearance | art: Angel Dog\n- Choose full-window themes, window proportions, frame and button styles, chat colors, and per-friend accents.\n- Preview changes before saving. Message shape, size, spacing, and timestamps are adjustable.\n\n=== CHANGES | NRG and Roguelike | art: Cloudwatcher\n- Ten more NRG cell shapes, including Coin, Shield Crest, Star Bloom, and Comet Wisp.\n- New Roguelike cards appear first in the deck editor. Toggle deck highlights to see which cards are already in your deck.\n- Create and reassign Leader relics in Roguelike Tuning.\n- Enemy Spirit destructions now award Roguelike coins, and refreshing boosted cards no longer replays their draw animation.",
       "at": 1795862877031
+    },
+    {
+      "version": "0.2.58",
+      "text": "**The Customization & Roguelike Update.** More ways to dress up your game, cleaner messaging, and fixes for Roguelike rewards and card play.\n\n=== LOOKS | Cosmetics and avatars | art: Dancing Cat\n- New sleeves include Cherry Blossom, Helpful Faevela, and Dancing Cat. The animated sleeves keep their motion in previews.\n- NRG cells have refreshed shapes and rendering. Board zones and the opening presentation received visual updates.\n- Avatar cropping, sleeve editing, and the Customize screen have been updated.\n\n=== ONLINE | Friends and messages | art: Angel Dog\n- Short messages stay on one line, and longer bubbles use more of the chat area on mobile.\n- Tap or click a message for **Reply, Copy, or Report**. Tap outside the emoji picker to close it.\n\n=== MODE | Roguelike | art: Frontline Ruler Drakka\n- **Frontline Ruler Drakka** joins the Leader roster, with refreshed Leader packs, mini packs, and opponent configurations.\n- Mini-boss rerolls look for different enemy relics. Shop and curse rerolls also get refreshed choices.\n- Defeating the final boss restores the Legendary relic reward after the card reels. Older live tuning preserves those rewards.\n- Updated relics, Ascensions, and Leader and deck tuning are included in this build.\n\n=== CARDS | Cards and gameplay | art: Cloudwatcher\n- **Rockjaw Tortoise** replaces Rockjaw Turtle, with compatibility for saved decks and updated cards and thumbnails.\n- Improved effect targeting, token handling, AI decisions, public reveals, and hand previews.\n- Game rules support live changes to opening hands, hand limits, constructed copy limits, pack odds, and the constructed ban list.\n\n=== CHANGES | Admin and release tools | art: Ourrk, the Giant\n- The Admin panel can manage economy settings, rules, bans, and cosmetic availability. Stage cosmetic changes before publishing them.\n- **Reports** can clear resolved items by kind. **Live Cards** can revert all live overrides. **Admin log** can clear old entries and records who cleared them.\n- Improved live settings import and synchronization for installed games and the match engine.",
+      "at": 1795932323562
     }
   ]
 }

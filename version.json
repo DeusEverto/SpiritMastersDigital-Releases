@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.60",
+  "latest_version": "0.2.61",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0005-0.2.60",
-      "version": "0.2.60",
-      "file": "0005-0.2.60.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.60/0005-0.2.60.pck",
-      "sha256": "eb5cf3acdcf8cd2ce5a39010a295d699953bb246a1798c7f4fb5015e72240869",
-      "size": 211472380,
+      "id": "0006-0.2.61",
+      "version": "0.2.61",
+      "file": "0006-0.2.61.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.61/0006-0.2.61.pck",
+      "sha256": "123fd71242ae1a87548a3c520d65057b9660c489447593eb055f4ac2d5e79754",
+      "size": 211557020,
       "notes": ""
     }
   ],
@@ -162,6 +162,11 @@
       "version": "0.2.60",
       "text": "Update 0.2.60: Replays and Quick Chat\nWatch your matches again, send them to friends, keep chatting while you play, and a cooler-running phone.\n\n=== NEW | Match replays | art: Fortune Teller\n- Your last **10 matches** are saved to watch again in **Progress > Replays**, online and against the AI\n- Play, pause, speed up, and skip back or forward a turn; **Keep** a favourite past the last 10\n- Against the AI, turn on **Show AI's hand** to see what it was holding\n- **Send a replay to a friend**: they see what a spectator would, your hand stays hidden\n\n=== ONLINE | Quick chat | art: Angel Dog\n- **Minimize** a chat to a bubble in the corner and keep talking during a Roguelike run, a match or anywhere else\n- New messages show as a count on the bubble; **Reply** on a message opens the quick chat\n\n=== CHANGES | Phones | art: Polar Wyvern\n- New **Graphics** setting (High, Balanced, Battery saver). Phones start on Balanced at **30 fps**, much cooler and lighter on the battery\n- Your Frame rate and Vibration choices are now saved\n- The opponent's hand is centred and easier to see\n- Bigger cards in the Roguelike shop, and the reward reels' buttons fit on screen\n\n=== CHANGES | Help improve the game | art: Cloudwatcher\n- You can choose to share how you play, to help balance cards and improve the AI. It's **off unless you say yes**, and you can change it any time in Settings > Gameplay\n\n=== FIXES | Fixes | art: Pyrelite Mage\n- Brute Strength now gives +1 ATK",
       "at": 1796017277520
+    },
+    {
+      "version": "0.2.61",
+      "text": "**The Menu Themes & Look Studio Update.** Colour the menus your way, pick a whole new style, and enjoy livelier NRG meters.\n\n=== LOOKS | Menu themes | art: Cloudwatcher\n- Open **Settings > Display > Menu theme** to recolour the menus: Gilded, Ember, Tidewater, Wildwood, Arcane, Moonlit, Blossom, Glacier, Sunset, Royal, Comet, Sweets, Frost, Fairy, Dragon and Voltage. All free for everyone.\n- Changing a theme updates the screen straight away, with no reload.\n- New fonts for titles, buttons and text across the menus.\n\n=== LOOKS | Menu styles | art: Dancing Cat\n- **Settings > Display > Menu style** changes how the menus look and move: Classic, Sharp, Rounded, Retro, Minimal, Storybook, Temple, Arcade, Rebel, Tactical, Gleam, Bold, Quest and Crystal.\n- Each style brings its own window frames, title decorations, button motion, selection marks and \"New\" badges, in any theme's colours.\n- Black hover boxes are gone everywhere.\n\n=== LOOKS | Livelier NRG meters | art: Astral Moth\n- Every themed NRG meter now shows its **own living effect** inside its cells: frost, embers, waves, stars, smoke, sunrays, a rainbow sheen and more.\n- Gemcut, Runestone, Bladeline, Capsule, Gilded Ornate and Halo Glow get their own effects: glints, glowing runes, a blade glint, bubbles, gold glitter and an orbiting light.\n- Purple: Arcana now crackles with **electric arcs**.\n- The cell the meter stands on is **charged with its colour**, with energy flowing through it and a breathing glow.\n\n=== LOOKS | New NRG cell shapes | art: Arcturus the Icebreaker\n- Ten new cell shapes: **Lantern, Molten Rock, Clockwork Gear, Ice Block, Sealed Scroll, Crystal Cluster, Skull, Overgrown Plank, Treasure Chest and Wrapped Candy**. Each one is a little object that moves.\n- Coin is now a minted coin with a ridged edge and a passing shine.\n- Kite Crystal, Shield Crest, Chevron, Octagon, Hourglass, Star Bloom, Moon Gate, Notched Plate and Comet Wisp are retired. If you used one, you go back to the cell shape you had before it.\n\n=== LOOKS | New menu backgrounds | art: Aqua Elemental\n- All-new painted menu backgrounds: **Ancient Forest, Autumn Sunset, Floating Islands, Forgotten Graveyard, Frost Cavern, Mountain Aurora, Sunken Ruins and Volcanic Realm**.\n- If you had an old one equipped, you get its new version automatically.\n\n=== CHANGES | Limited-time looks | art: Beckoning Mask\n- When a limited-time cosmetic, theme or style ends, you get back **the one you used before it**, not the default.\n\n=== FIXES | Attacks | art: Quaking Mammoth\n- A Spirit that leaves the field before combat (for example, destroyed by its own attack effect) **ends its attack**. No guard step, no combat damage.\n\n=== ADMIN | Look Studio | art: Ourrk, the Giant\n- **Admin Tools > Look Studio** makes menu themes, mix-and-match styles, menu backgrounds, profile backgrounds and banners without an update.\n- Choose who gets each one (everyone, chosen roles or players, or a draft only admins see), for good or for a number of days. Backgrounds and banners can be free, sold for coins or locked.\n- Live card and cosmetic edits now save into the project automatically when an admin signs in from the Godot project.",
+      "at": 1796175039565
     }
   ]
 }

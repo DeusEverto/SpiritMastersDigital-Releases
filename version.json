@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.61",
+  "latest_version": "0.2.62",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0006-0.2.61",
-      "version": "0.2.61",
-      "file": "0006-0.2.61.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.61/0006-0.2.61.pck",
-      "sha256": "123fd71242ae1a87548a3c520d65057b9660c489447593eb055f4ac2d5e79754",
-      "size": 211557020,
+      "id": "0007-0.2.62",
+      "version": "0.2.62",
+      "file": "0007-0.2.62.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.62/0007-0.2.62.pck",
+      "sha256": "74d1f1063a962660fa0f0113ee4ef08cc5accfbd1859851cf91ea0fbe29c907b",
+      "size": 226464732,
       "notes": ""
     }
   ],
@@ -167,6 +167,11 @@
       "version": "0.2.61",
       "text": "**The Menu Themes & Look Studio Update.** Colour the menus your way, pick a whole new style, and enjoy livelier NRG meters.\n\n=== LOOKS | Menu themes | art: Cloudwatcher\n- Open **Settings > Display > Menu theme** to recolour the menus: Gilded, Ember, Tidewater, Wildwood, Arcane, Moonlit, Blossom, Glacier, Sunset, Royal, Comet, Sweets, Frost, Fairy, Dragon and Voltage. All free for everyone.\n- Changing a theme updates the screen straight away, with no reload.\n- New fonts for titles, buttons and text across the menus.\n\n=== LOOKS | Menu styles | art: Dancing Cat\n- **Settings > Display > Menu style** changes how the menus look and move: Classic, Sharp, Rounded, Retro, Minimal, Storybook, Temple, Arcade, Rebel, Tactical, Gleam, Bold, Quest and Crystal.\n- Each style brings its own window frames, title decorations, button motion, selection marks and \"New\" badges, in any theme's colours.\n- Black hover boxes are gone everywhere.\n\n=== LOOKS | Livelier NRG meters | art: Astral Moth\n- Every themed NRG meter now shows its **own living effect** inside its cells: frost, embers, waves, stars, smoke, sunrays, a rainbow sheen and more.\n- Gemcut, Runestone, Bladeline, Capsule, Gilded Ornate and Halo Glow get their own effects: glints, glowing runes, a blade glint, bubbles, gold glitter and an orbiting light.\n- Purple: Arcana now crackles with **electric arcs**.\n- The cell the meter stands on is **charged with its colour**, with energy flowing through it and a breathing glow.\n\n=== LOOKS | New NRG cell shapes | art: Arcturus the Icebreaker\n- Ten new cell shapes: **Lantern, Molten Rock, Clockwork Gear, Ice Block, Sealed Scroll, Crystal Cluster, Skull, Overgrown Plank, Treasure Chest and Wrapped Candy**. Each one is a little object that moves.\n- Coin is now a minted coin with a ridged edge and a passing shine.\n- Kite Crystal, Shield Crest, Chevron, Octagon, Hourglass, Star Bloom, Moon Gate, Notched Plate and Comet Wisp are retired. If you used one, you go back to the cell shape you had before it.\n\n=== LOOKS | New menu backgrounds | art: Aqua Elemental\n- All-new painted menu backgrounds: **Ancient Forest, Autumn Sunset, Floating Islands, Forgotten Graveyard, Frost Cavern, Mountain Aurora, Sunken Ruins and Volcanic Realm**.\n- If you had an old one equipped, you get its new version automatically.\n\n=== CHANGES | Limited-time looks | art: Beckoning Mask\n- When a limited-time cosmetic, theme or style ends, you get back **the one you used before it**, not the default.\n\n=== FIXES | Attacks | art: Quaking Mammoth\n- A Spirit that leaves the field before combat (for example, destroyed by its own attack effect) **ends its attack**. No guard step, no combat damage.\n\n=== ADMIN | Look Studio | art: Ourrk, the Giant\n- **Admin Tools > Look Studio** makes menu themes, mix-and-match styles, menu backgrounds, profile backgrounds and banners without an update.\n- Choose who gets each one (everyone, chosen roles or players, or a draft only admins see), for good or for a number of days. Backgrounds and banners can be free, sold for coins or locked.\n- Live card and cosmetic edits now save into the project automatically when an admin signs in from the Godot project.",
       "at": 1796175039565
+    },
+    {
+      "version": "0.2.62",
+      "text": "**The Arcade Update.** Pick a duelist, beat their deck, and earn rewards along the way.\n\n=== NEW | Arcade mode | art: Frontline Ruler Drakka\n- A new mode on the main menu: **Arcade**. Pick from **48 duelists** on a portrait grid and take them on with any of your own decks.\n- Every duelist is open from the start, each with their own deck, difficulty and lines.\n- Their decks and rewards stay hidden: you find out what you've earned when you win.\n- The first win against each duelist pays coins, cards or both, and you might get a card from their deck. Later wins pay a few coins (up to 10 paid wins a day).\n- Twelve duelists give their own **title** the first time you beat them, including **Arcade Legend** for beating Aeon, the First Master.\n- Arcade games show up on your Stats page.\n\n=== NEW | New cards | art: Rockjaw Turtle\n- New cards: **Linvail, the Inspiring Bard, Gobsmacked, Invigorate, Totem of Life, Rockjaw Turtle and Change of Fate**.\n- Updated: **Franklin the Stoneshell** and **Minotara, the Champion**.\n\n=== FIXES | Sharper menu backgrounds | art: Aqua Elemental\n- The new painted menu backgrounds now show at **full quality**. They looked blotchy and rough, especially on smaller screens.\n\n=== FIXES | Effects | art: Quaking Mammoth\n- An effect that deals **0 damage** no longer counts as dealing damage.\n- Upgrades for a card that damages itself now **lower that self-damage** instead of raising it.\n\n=== ADMIN | Arcade Workshop | art: Mr Rhino\n- **Admin Tools > Arcade Workshop** edits every Arcade duelist: name, title, portrait, difficulty, lines, Leader and deck (built in the Deck Editor), and rewards.\n- Add, copy, delete and reorder duelists. Portraits can be a card's art or a **picture of your own**.\n- Saving from the installed game sends the changes to every player straight away.",
+      "at": 1796194198917
     }
   ]
 }

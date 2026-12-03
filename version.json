@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.63",
+  "latest_version": "0.2.64",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0008-0.2.63",
-      "version": "0.2.63",
-      "file": "0008-0.2.63.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.63/0008-0.2.63.pck",
-      "sha256": "b14fec0de2778145589dbcdf5b8b2a42f054ef8a8814031c4126fd0da8f8e9bb",
-      "size": 226471244,
+      "id": "0009-0.2.64",
+      "version": "0.2.64",
+      "file": "0009-0.2.64.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.64/0009-0.2.64.pck",
+      "sha256": "90e56346886c6a61966b20b17a7cb207cf090f6e72d9a6770fd2409f5eb9d192",
+      "size": 247297660,
       "notes": ""
     }
   ],
@@ -172,6 +172,11 @@
       "version": "0.2.63",
       "text": "**The Arcade Update.** Pick a duelist, beat their deck, and earn rewards along the way. Plus menu backgrounds in their true colours.\n\n=== NEW | Arcade mode | art: Frontline Ruler Drakka\n- A new mode on the main menu: **Arcade**. Pick from **48 duelists** on a portrait grid and take them on with any of your own decks.\n- Every duelist is open from the start, each with their own deck, difficulty and lines.\n- Their decks and rewards stay hidden: you find out what you've earned when you win.\n- The first win against each duelist pays coins, cards or both, and you might get a card from their deck. Later wins pay a few coins (up to 10 paid wins a day).\n- Twelve duelists give their own **title** the first time you beat them, including **Arcade Legend** for beating Aeon, the First Master.\n- Arcade games show up on your Stats page.\n\n=== NEW | New cards | art: Rockjaw Turtle\n- New cards: **Linvail, the Inspiring Bard, Gobsmacked, Invigorate, Totem of Life, Rockjaw Turtle and Change of Fate**.\n- Updated: **Franklin the Stoneshell** and **Minotara, the Champion**.\n\n=== FIXES | Menu backgrounds, as painted | art: Aqua Elemental\n- Menu and profile backgrounds were drawn **too dark and muddy**. They now show in their true colours, at full quality.\n- The painted menu backgrounds have **no effects or shading** over them any more: just the picture.\n\n=== FIXES | Effects | art: Quaking Mammoth\n- An effect that deals **0 damage** no longer counts as dealing damage.\n- Upgrades for a card that damages itself now **lower that self-damage** instead of raising it.\n\n=== ADMIN | Arcade Workshop | art: Mr Rhino\n- **Admin Tools > Arcade Workshop** edits every Arcade duelist: name, title, portrait, difficulty, lines, Leader and deck (built in the Deck Editor), and rewards.\n- Add, copy, delete and reorder duelists. Portraits can be a card's art or a **picture of your own**.\n- Saving from the installed game sends the changes to every player straight away.",
       "at": 1796194792296
+    },
+    {
+      "version": "0.2.64",
+      "text": "Update 0.2.64: Recent Players and Group Chats\nMessage the people you play, chat in groups, rate Arcade decks, and set up every control your way.\n\n=== ONLINE | Friends and chat | art: Angel Dog\n- New **Recent** tab in Friends: everyone you played online lately, **when** you played and how it went\n- **Message** or **Add Friend** straight from the Recent tab. Players who played each other can message each other\n- **Group chats**: start one with New Group Chat and talk with several friends at once\n- Withdraw a friend request you sent\n\n=== MODE | Arcade | art: Fortune Teller\n- Every deck shows a **star rating** from half a star up to 5, and **6 crimson stars** for the very hardest\n- Pick the deck you'll face from the character's **Deck** list\n- Characters have profiles, colour backdrops and things to say during the duel\n\n=== MODE | Roguelike | art: Red Wyvern\n- **The Last Rest** before the boss: heal your Leader, or take a random gift from the shop\n- Events come up a little more often\n- The Slow start wager's extra reel is a card from the deck you beat, and the wager says so\n- Event card rewards fit the screen\n\n=== CHANGES | Controls and settings | art: Cloudwatcher\n- **Settings > Controls**: every control listed, and keyboard, mouse and controller are all rebindable\n- Controls are split into **Menus**, **Matches** and **Deck building** pages\n- Phones and PCs keep their own graphics settings; Settings fits a phone's screen\n\n=== LOOKS | Looks and deck building | art: Polar Wyvern\n- Background light effects (Twinkle, Embers, Aurora, Fireflies, Pulse, Shimmer) look much better, with an **amount** setting\n- **Deck helper**: Help me build suggests cards for your deck and explains why\n- **Deck codes** are now short 8-digit numbers\n- Menu backgrounds show at their full painted size\n\n=== FIXES | Fixes | art: Zog, the Enforcer\n- **Zog, the Enforcer** asks before sacrificing a Goblin\n- A Spirit's green **+X** heal rises over that Spirit, not the middle of the table\n- No hover pop-ups on lists\n- Inspecting a window never inspects the board card behind it",
+      "at": 1796295225464
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.66",
+  "latest_version": "0.2.67",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0011-0.2.66",
-      "version": "0.2.66",
-      "file": "0011-0.2.66.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.66/0011-0.2.66.pck",
-      "sha256": "58f44c5a7e05a6453cba533092c745f589a63afdb93d0d2d62fad307572d6dff",
-      "size": 287871372,
+      "id": "0012-0.2.67",
+      "version": "0.2.67",
+      "file": "0012-0.2.67.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.67/0012-0.2.67.pck",
+      "sha256": "1776f03229be9cb2bea58c2cda9dc1828098e459f920c3f02c421fad0676e7fc",
+      "size": 250063324,
       "notes": ""
     }
   ],
@@ -187,6 +187,11 @@
       "version": "0.2.66",
       "text": "**Spirit Masters 0.2.66** brings faster Endless deck editing, previews for relic raises, and more ways to play and chat with friends.\n\n=== ROGUELIKE | Faster Endless runs | art: Cloudwatcher\n- The **Deck Editor** opens faster with large card pools. It loads artwork for the page you\u2019re viewing and restores your saved deck and card upgrades.\n- The **HP bar** stays a fixed width, and relics and charms scroll without pushing the run screen sideways.\n- Run time counts time spent actively playing instead of time elapsed between starting and finishing the run.\n\n=== ROGUELIKE | Shop and relics | art: Ourrk, the Giant\n- **Preview Raise** shows the current effect, the next rarity\u2019s effect, and the coin price before you buy.\n- The **Raise a Relic** grid uses the full screen width and scrolls for large relic collections.\n- The shop\u2019s **Relics** button opens your collection on its own scrollable page.\n- Individual shop cards show how many copies you own. The card upgrade screens show your current HP and coins.\n- Press **Esc** to open the run menu with Settings, Compendium, Saves, and Report a Problem.\n- Updated the Witch of the Wildwood\u2019s starting packs, Longhorn Elk\u2019s Big Body relic, and the defaults for shop boosts and events.\n\n=== ARCADE | More decks per opponent | art: Giant Panda\n- Swap between an Arcade character\u2019s available decks. Each deck can have its own Leader, difficulty, stars, signature card, and dialogue.\n- Arcade now displays the portrait roster and awards cards from the deck you actually fought. Long deck names stay inside the dropdown.\n\n=== DECKS | Deck Helper and AI | art: Night Magician\n- Improved the **Deck Helper\u2019s** deck review and suggestions for cards you own.\n- AI opponents weigh effect targets more carefully.\n- The SD05 starter deck and two Roguelike mini packs now use the current Interdimensional Matter Teleporter card.\n\n=== SOCIAL | Groups and spectators | art: Traveler & Companion\n- Minimize a group chat into a corner bubble. It shows unread messages, identifies each sender, and lets you reply while you play.\n- **Stop Watching** now leaves the spectator view without reopening the same match when you return to the lobby.\n- A new update alert appears when a release is available. Online player seats and Ranked use the current supported client version.\n\n=== FIXES | Card effects and artwork | art: Marine Biologist\n- **Marine Biologist** gives a +1 ATK counter to the first eligible Spirit that attacks. Unrelated attackers leave the effect available.\n- Equipment broken during combat can still trigger from that combat\u2019s damage or destruction.\n- NRG crossing to the opponent\u2019s side during their effect advances the turn after combat and pending effects resolve.\n- Fixed colour wheels closing as soon as they opened. Updated card artwork and Arcade portraits.",
       "at": 1796377694849
+    },
+    {
+      "version": "0.2.67",
+      "text": "**Spirit Masters 0.2.67** fixes Gatekeep, Unguardable and Zog, shows Roguelike relics and upgrades where they belong, and makes dropdowns swipeable on phones.\n\n=== FIXES | Gatekeep and Unguardable | art: Howling Wolf\n- With more than one **Gatekeep** Spirit, choosing **No** offers the next one for the same attack. Every new attack asks again while one can still ready.\n- An enemy Leader with **Unguardable** can no longer be guarded, and Gatekeep isn't offered against an Unguardable attack.\n\n=== FIXES | Zog, the Enforcer | art: Zog, the Enforcer\n- **Zog** readies himself after his sacrifice. When the Goblin he gave up stood to his left, the card after him used to ready instead.\n\n=== ROGUELIKE | Relics and upgrades | art: Witch of the Wildwood\n- **Devil's Bargain** and the relics that give extra opening cards change your hand before the mulligan screen, so the hand you see is the hand you keep. Mulligans draw the same size.\n- Your Leader's gained keywords now show on its card during fights, not only in the shop. The enemy Leader's do too.\n- Pack cards say **Upgraded** only when that pack gave them a new upgrade.\n\n=== PHONES | Swipe dropdowns | art: Pack Wolf\n- Swipe a dropdown's list to scroll it. Lifting your finger after a swipe no longer picks the option under it; tap to pick.\n- **Arcade** portraits from the Workshop now download on phones that never had live card art (Celeste Holloway was blank).\n\n=== THEMES | Prism | art: Vespera Grimwold, Death Whisperer\n- The **Prism** theme's rainbow edge now flows round every box, not only window edges. It stays still in Low-end mode and with Reduced motion on.\n\n=== FIXES | Account Settings | art: Gren-Goblin Pyromancer\n- Opening **Account Settings** from the profile menu no longer crashes the game.",
+      "at": 1796413512592
     }
   ]
 }

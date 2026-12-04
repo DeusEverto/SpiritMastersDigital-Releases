@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.64",
+  "latest_version": "0.2.65",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0009-0.2.64",
-      "version": "0.2.64",
-      "file": "0009-0.2.64.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.64/0009-0.2.64.pck",
-      "sha256": "90e56346886c6a61966b20b17a7cb207cf090f6e72d9a6770fd2409f5eb9d192",
-      "size": 247297660,
+      "id": "0010-0.2.65",
+      "version": "0.2.65",
+      "file": "0010-0.2.65.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.65/0010-0.2.65.pck",
+      "sha256": "eaa30c607482d06392bff480614aa8e5115a2bec88fb325969635d68a97f5059",
+      "size": 248592716,
       "notes": ""
     }
   ],
@@ -177,6 +177,11 @@
       "version": "0.2.64",
       "text": "Update 0.2.64: Recent Players and Group Chats\nMessage the people you play, chat in groups, rate Arcade decks, and set up every control your way.\n\n=== ONLINE | Friends and chat | art: Angel Dog\n- New **Recent** tab in Friends: everyone you played online lately, **when** you played and how it went\n- **Message** or **Add Friend** straight from the Recent tab. Players who played each other can message each other\n- **Group chats**: start one with New Group Chat and talk with several friends at once\n- Withdraw a friend request you sent\n\n=== MODE | Arcade | art: Fortune Teller\n- Every deck shows a **star rating** from half a star up to 5, and **6 crimson stars** for the very hardest\n- Pick the deck you'll face from the character's **Deck** list\n- Characters have profiles, colour backdrops and things to say during the duel\n\n=== MODE | Roguelike | art: Red Wyvern\n- **The Last Rest** before the boss: heal your Leader, or take a random gift from the shop\n- Events come up a little more often\n- The Slow start wager's extra reel is a card from the deck you beat, and the wager says so\n- Event card rewards fit the screen\n\n=== CHANGES | Controls and settings | art: Cloudwatcher\n- **Settings > Controls**: every control listed, and keyboard, mouse and controller are all rebindable\n- Controls are split into **Menus**, **Matches** and **Deck building** pages\n- Phones and PCs keep their own graphics settings; Settings fits a phone's screen\n\n=== LOOKS | Looks and deck building | art: Polar Wyvern\n- Background light effects (Twinkle, Embers, Aurora, Fireflies, Pulse, Shimmer) look much better, with an **amount** setting\n- **Deck helper**: Help me build suggests cards for your deck and explains why\n- **Deck codes** are now short 8-digit numbers\n- Menu backgrounds show at their full painted size\n\n=== FIXES | Fixes | art: Zog, the Enforcer\n- **Zog, the Enforcer** asks before sacrificing a Goblin\n- A Spirit's green **+X** heal rises over that Spirit, not the middle of the table\n- No hover pop-ups on lists\n- Inspecting a window never inspects the board card behind it",
       "at": 1796295225464
+    },
+    {
+      "version": "0.2.65",
+      "text": "Update 0.2.65: Roguelike Wagers and Mini-boss Boosts\nAlways know which fight you're on, see what wagers and mini-bosses pay out, and meet 14 new Arcade characters.\n\n=== MODE | Roguelike | art: Red Wyvern\n- **Fight tracker**: \"Fight 4 of 10\" and a pip for every fight on every run screen and during matches. Mini-bosses are diamonds, the boss is red\n- **Wager reminder**: during a fight where you took the wager, the right side of the screen shows the handicap and what winning gets you\n- **Wager won!** Beating a wagered fight shows the reward you won: coins, a relic, an upgraded card or the extra reel\n- **Mini-boss shop boosts**: each mini-boss shows the cards it adds to your next shop, like +3 Warrior cards\n- Relics for your deck's most common Spirit class turn up more often in shops and events\n- **Relic sets**: a set relic shows the whole set, which pieces you own and what's still missing\n- Card upgrades keep growing (damage and other numbers past +2), and some cards can upgrade to \"Its ability costs 1 less\"\n- Opponent Leaders show their upgrades\n- **Compendium**: browse every relic, set, fusion, charm and opponent relic from any Roguelike screen\n- Relic text shows what the relic does now, with grown numbers highlighted\n- Events say whether a reward is a card or a relic\n\n=== MODE | Arcade | art: Fortune Teller\n- **14 new characters** with themed 50-card decks, profiles and lines\n- Every Arcade deck uses only its Leader's colour\n\n=== CHANGES | Gameplay | art: Howling Wolf\n- A Spirit summoned this turn can use abilities that don't exhaust it, like Howling Wolf's howl. Abilities that exhaust still wait a turn without Swift\n- The AI names cards with purpose: it picks the card of yours that hurts most to lose, never one of its own\n\n=== FIXES | Fixes | art: Angel Dog\n- The deck manager no longer shows a card upgraded from a previous Roguelike run\n- Roguelike relic columns no longer cover the fight result screen\n- Phone layouts fit the Roguelike ladder, mini-boss choices and wager reminder\n- Group chats list their members in the header",
+      "at": 1796355606917
     }
   ]
 }

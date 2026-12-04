@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.65",
+  "latest_version": "0.2.66",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0010-0.2.65",
-      "version": "0.2.65",
-      "file": "0010-0.2.65.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.65/0010-0.2.65.pck",
-      "sha256": "eaa30c607482d06392bff480614aa8e5115a2bec88fb325969635d68a97f5059",
-      "size": 248592716,
+      "id": "0011-0.2.66",
+      "version": "0.2.66",
+      "file": "0011-0.2.66.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.66/0011-0.2.66.pck",
+      "sha256": "58f44c5a7e05a6453cba533092c745f589a63afdb93d0d2d62fad307572d6dff",
+      "size": 287871372,
       "notes": ""
     }
   ],
@@ -182,6 +182,11 @@
       "version": "0.2.65",
       "text": "Update 0.2.65: Roguelike Wagers and Mini-boss Boosts\nAlways know which fight you're on, see what wagers and mini-bosses pay out, and meet 14 new Arcade characters.\n\n=== MODE | Roguelike | art: Red Wyvern\n- **Fight tracker**: \"Fight 4 of 10\" and a pip for every fight on every run screen and during matches. Mini-bosses are diamonds, the boss is red\n- **Wager reminder**: during a fight where you took the wager, the right side of the screen shows the handicap and what winning gets you\n- **Wager won!** Beating a wagered fight shows the reward you won: coins, a relic, an upgraded card or the extra reel\n- **Mini-boss shop boosts**: each mini-boss shows the cards it adds to your next shop, like +3 Warrior cards\n- Relics for your deck's most common Spirit class turn up more often in shops and events\n- **Relic sets**: a set relic shows the whole set, which pieces you own and what's still missing\n- Card upgrades keep growing (damage and other numbers past +2), and some cards can upgrade to \"Its ability costs 1 less\"\n- Opponent Leaders show their upgrades\n- **Compendium**: browse every relic, set, fusion, charm and opponent relic from any Roguelike screen\n- Relic text shows what the relic does now, with grown numbers highlighted\n- Events say whether a reward is a card or a relic\n\n=== MODE | Arcade | art: Fortune Teller\n- **14 new characters** with themed 50-card decks, profiles and lines\n- Every Arcade deck uses only its Leader's colour\n\n=== CHANGES | Gameplay | art: Howling Wolf\n- A Spirit summoned this turn can use abilities that don't exhaust it, like Howling Wolf's howl. Abilities that exhaust still wait a turn without Swift\n- The AI names cards with purpose: it picks the card of yours that hurts most to lose, never one of its own\n\n=== FIXES | Fixes | art: Angel Dog\n- The deck manager no longer shows a card upgraded from a previous Roguelike run\n- Roguelike relic columns no longer cover the fight result screen\n- Phone layouts fit the Roguelike ladder, mini-boss choices and wager reminder\n- Group chats list their members in the header",
       "at": 1796355606917
+    },
+    {
+      "version": "0.2.66",
+      "text": "**Spirit Masters 0.2.66** brings faster Endless deck editing, previews for relic raises, and more ways to play and chat with friends.\n\n=== ROGUELIKE | Faster Endless runs | art: Cloudwatcher\n- The **Deck Editor** opens faster with large card pools. It loads artwork for the page you\u2019re viewing and restores your saved deck and card upgrades.\n- The **HP bar** stays a fixed width, and relics and charms scroll without pushing the run screen sideways.\n- Run time counts time spent actively playing instead of time elapsed between starting and finishing the run.\n\n=== ROGUELIKE | Shop and relics | art: Ourrk, the Giant\n- **Preview Raise** shows the current effect, the next rarity\u2019s effect, and the coin price before you buy.\n- The **Raise a Relic** grid uses the full screen width and scrolls for large relic collections.\n- The shop\u2019s **Relics** button opens your collection on its own scrollable page.\n- Individual shop cards show how many copies you own. The card upgrade screens show your current HP and coins.\n- Press **Esc** to open the run menu with Settings, Compendium, Saves, and Report a Problem.\n- Updated the Witch of the Wildwood\u2019s starting packs, Longhorn Elk\u2019s Big Body relic, and the defaults for shop boosts and events.\n\n=== ARCADE | More decks per opponent | art: Giant Panda\n- Swap between an Arcade character\u2019s available decks. Each deck can have its own Leader, difficulty, stars, signature card, and dialogue.\n- Arcade now displays the portrait roster and awards cards from the deck you actually fought. Long deck names stay inside the dropdown.\n\n=== DECKS | Deck Helper and AI | art: Night Magician\n- Improved the **Deck Helper\u2019s** deck review and suggestions for cards you own.\n- AI opponents weigh effect targets more carefully.\n- The SD05 starter deck and two Roguelike mini packs now use the current Interdimensional Matter Teleporter card.\n\n=== SOCIAL | Groups and spectators | art: Traveler & Companion\n- Minimize a group chat into a corner bubble. It shows unread messages, identifies each sender, and lets you reply while you play.\n- **Stop Watching** now leaves the spectator view without reopening the same match when you return to the lobby.\n- A new update alert appears when a release is available. Online player seats and Ranked use the current supported client version.\n\n=== FIXES | Card effects and artwork | art: Marine Biologist\n- **Marine Biologist** gives a +1 ATK counter to the first eligible Spirit that attacks. Unrelated attackers leave the effect available.\n- Equipment broken during combat can still trigger from that combat\u2019s damage or destruction.\n- NRG crossing to the opponent\u2019s side during their effect advances the turn after combat and pending effects resolve.\n- Fixed colour wheels closing as soon as they opened. Updated card artwork and Arcade portraits.",
+      "at": 1796377694849
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.67",
+  "latest_version": "0.2.68",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0012-0.2.67",
-      "version": "0.2.67",
-      "file": "0012-0.2.67.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.67/0012-0.2.67.pck",
-      "sha256": "1776f03229be9cb2bea58c2cda9dc1828098e459f920c3f02c421fad0676e7fc",
-      "size": 250063324,
+      "id": "0013-0.2.68",
+      "version": "0.2.68",
+      "file": "0013-0.2.68.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.68/0013-0.2.68.pck",
+      "sha256": "2696a3a0309dd854a5266bc3fb903188e43feee5f540e6131b91174eba03a06c",
+      "size": 281087820,
       "notes": ""
     }
   ],
@@ -192,6 +192,11 @@
       "version": "0.2.67",
       "text": "**Spirit Masters 0.2.67** fixes Gatekeep, Unguardable and Zog, shows Roguelike relics and upgrades where they belong, and makes dropdowns swipeable on phones.\n\n=== FIXES | Gatekeep and Unguardable | art: Howling Wolf\n- With more than one **Gatekeep** Spirit, choosing **No** offers the next one for the same attack. Every new attack asks again while one can still ready.\n- An enemy Leader with **Unguardable** can no longer be guarded, and Gatekeep isn't offered against an Unguardable attack.\n\n=== FIXES | Zog, the Enforcer | art: Zog, the Enforcer\n- **Zog** readies himself after his sacrifice. When the Goblin he gave up stood to his left, the card after him used to ready instead.\n\n=== ROGUELIKE | Relics and upgrades | art: Witch of the Wildwood\n- **Devil's Bargain** and the relics that give extra opening cards change your hand before the mulligan screen, so the hand you see is the hand you keep. Mulligans draw the same size.\n- Your Leader's gained keywords now show on its card during fights, not only in the shop. The enemy Leader's do too.\n- Pack cards say **Upgraded** only when that pack gave them a new upgrade.\n\n=== PHONES | Swipe dropdowns | art: Pack Wolf\n- Swipe a dropdown's list to scroll it. Lifting your finger after a swipe no longer picks the option under it; tap to pick.\n- **Arcade** portraits from the Workshop now download on phones that never had live card art (Celeste Holloway was blank).\n\n=== THEMES | Prism | art: Vespera Grimwold, Death Whisperer\n- The **Prism** theme's rainbow edge now flows round every box, not only window edges. It stays still in Low-end mode and with Reduced motion on.\n\n=== FIXES | Account Settings | art: Gren-Goblin Pyromancer\n- Opening **Account Settings** from the profile menu no longer crashes the game.",
       "at": 1796413512592
+    },
+    {
+      "version": "0.2.68",
+      "text": "**Spirit Masters 0.2.68** makes the AI play its cards at the right moments, adds a Roguelike events editor, and tidies the deck editor.\n\n=== CHANGES | Smarter AI | art: Cybertech Hacker\n- The AI looks for a **lethal turn** first: it casts the spell or uses the ability that lets its attacks finish you, and aims it at the right Spirit.\n- Early on, a low-ATK Spirit **draws or sorts** instead of poking your Leader for 2. Card draw counts for more while the game has a long way to go.\n- **Maverick-9** splits its damage to wipe two small Spirits, and **Flooding** is cast when your empty board means its attackers can win next turn.\n- Heals save Spirits that would die next turn. The AI reorders decks, discards and picks cards back from the graveyard with real thought, and counts a guard's ATK bonus before attacking into it.\n\n=== ROGUELIKE | Events editor | art: Witch of the Wildwood\n- A new **Events** page in Roguelike Tuning: build events, pick their effects, and fix an event to a fight number.\n- **Banner of the Endless Horde** is now a Rare relic with no 4-copy limit. Its raise gives Spirits with 5 or more copies **+1 ATK**.\n\n=== CARDS | Card text | art: Mr Skeltal, Trumpet Skelton of the Abyss\n- Cards with **3 or more keywords** list them on one line, separated by commas.\n- **Badger Mole** only gains its NRG when it actually returns.\n- A temporary ATK bonus ending no longer wipes a lasting one on the same card.\n\n=== CHANGES | Deck editor | art: Star Fruit\n- Pick each deck's **card back** in Deck appearance & cosmetics. The old sleeve button and Refresh artwork are gone.\n- Two new menu backgrounds: **Candy Kingdom** and **Wicked Donation**.\n\n=== PHONES | Phone fixes | art: Maverick-9\n- No visible scroll bars; relic rows and the sell-relics grid fit the screen; **Help me build** is in the deck options menu.\n\n=== FIXES | Fixes | art: Flooding\n- Spirit Cleanser's graveyard cost now checks the right player's graveyard.\n- Exhausted Spirits are never offered as guards.",
+      "at": 1796465345265
     }
   ]
 }

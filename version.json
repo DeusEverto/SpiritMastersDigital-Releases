@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.68",
+  "latest_version": "0.2.69",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0013-0.2.68",
-      "version": "0.2.68",
-      "file": "0013-0.2.68.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.68/0013-0.2.68.pck",
-      "sha256": "2696a3a0309dd854a5266bc3fb903188e43feee5f540e6131b91174eba03a06c",
-      "size": 281087820,
+      "id": "0014-0.2.69",
+      "version": "0.2.69",
+      "file": "0014-0.2.69.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.69/0014-0.2.69.pck",
+      "sha256": "8eaa9f901c2178c4142702d33dd16c0f351e5282c1b92a205ec3d3202335b256",
+      "size": 281382300,
       "notes": ""
     }
   ],
@@ -197,6 +197,11 @@
       "version": "0.2.68",
       "text": "**Spirit Masters 0.2.68** makes the AI play its cards at the right moments, adds a Roguelike events editor, and tidies the deck editor.\n\n=== CHANGES | Smarter AI | art: Cybertech Hacker\n- The AI looks for a **lethal turn** first: it casts the spell or uses the ability that lets its attacks finish you, and aims it at the right Spirit.\n- Early on, a low-ATK Spirit **draws or sorts** instead of poking your Leader for 2. Card draw counts for more while the game has a long way to go.\n- **Maverick-9** splits its damage to wipe two small Spirits, and **Flooding** is cast when your empty board means its attackers can win next turn.\n- Heals save Spirits that would die next turn. The AI reorders decks, discards and picks cards back from the graveyard with real thought, and counts a guard's ATK bonus before attacking into it.\n\n=== ROGUELIKE | Events editor | art: Witch of the Wildwood\n- A new **Events** page in Roguelike Tuning: build events, pick their effects, and fix an event to a fight number.\n- **Banner of the Endless Horde** is now a Rare relic with no 4-copy limit. Its raise gives Spirits with 5 or more copies **+1 ATK**.\n\n=== CARDS | Card text | art: Mr Skeltal, Trumpet Skelton of the Abyss\n- Cards with **3 or more keywords** list them on one line, separated by commas.\n- **Badger Mole** only gains its NRG when it actually returns.\n- A temporary ATK bonus ending no longer wipes a lasting one on the same card.\n\n=== CHANGES | Deck editor | art: Star Fruit\n- Pick each deck's **card back** in Deck appearance & cosmetics. The old sleeve button and Refresh artwork are gone.\n- Two new menu backgrounds: **Candy Kingdom** and **Wicked Donation**.\n\n=== PHONES | Phone fixes | art: Maverick-9\n- No visible scroll bars; relic rows and the sell-relics grid fit the screen; **Help me build** is in the deck options menu.\n\n=== FIXES | Fixes | art: Flooding\n- Spirit Cleanser's graveyard cost now checks the right player's graveyard.\n- Exhausted Spirits are never offered as guards.",
       "at": 1796465345265
+    },
+    {
+      "version": "0.2.69",
+      "text": "**Spirit Masters 0.2.69** shows your card upgrades happening, trims the Roguelike relic list, and gives opponents a closer look before every fight.\n\n=== ROGUELIKE | Upgrades you can see | art: Happy Quokka\n- **Cards Upgraded** is its own pop-up: each card shows as it was, then glows and the upgrade **lands on the card** one after another.\n- Upgraded pulls in packs turn over as the plain card first, then get their upgrade and the **UPGRADED** tag.\n- Upgraded words and numbers are bright green with a **solid dark outline**, so they read on every card colour.\n\n=== ROGUELIKE | Choose your opponent | art: General Eadric of Valthorn\n- Pressing an opponent opens a **closer look**: their Leader card, every relic with what it does, and their deck. Then **Fight** or **Back**.\n- Opponent cards show relic icons only, in even rows, and their Leader upgrades are printed on the Leader card.\n- Long Endless runs no longer push screens off the edge: the screen **shrinks to fit**.\n\n=== CHANGES | Relics | art: Statue of Valor\n- **18 relics that did exactly the same as another** are gone; one of each remains. Leaders who started with one now start with the one that stayed, and runs in progress keep their relics.\n- **Armor has no number**: Bulwark Shield, Aegis of Dawn and Fortress Crown give plain Armor.\n- Results after a fight (upgrades, wagers, found packs, heals) are **pop-ups**, wager first.\n- The **Relics** button sits left of Compendium on every Roguelike screen; the header no longer lists relic icons. Esc, Start or the phone menu button opens the game menu.\n\n=== LOOKS | In the fight | art: Obsidian Horde Channeler\n- Your relics sit in **one column on the left** that scrolls when you have many.\n- **Fortune Teller's Eye** turns the top card of your deck face up on the deck itself.\n- The enemy's hand stays centred, however big it gets.\n- Enemy relics tell you what they do again when you hover them.",
+      "at": 1796499764057
     }
   ]
 }

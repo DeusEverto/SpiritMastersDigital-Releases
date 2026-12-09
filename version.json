@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.69",
+  "latest_version": "0.2.70",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0014-0.2.69",
-      "version": "0.2.69",
-      "file": "0014-0.2.69.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.69/0014-0.2.69.pck",
-      "sha256": "8eaa9f901c2178c4142702d33dd16c0f351e5282c1b92a205ec3d3202335b256",
-      "size": 281382300,
+      "id": "0015-0.2.70",
+      "version": "0.2.70",
+      "file": "0015-0.2.70.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.70/0015-0.2.70.pck",
+      "sha256": "dcf16de459dca0ba3529b20b825249b995c03b7f3e17b7adc5dd00e04f3f612e",
+      "size": 299273212,
       "notes": ""
     }
   ],
@@ -202,6 +202,11 @@
       "version": "0.2.69",
       "text": "**Spirit Masters 0.2.69** shows your card upgrades happening, trims the Roguelike relic list, and gives opponents a closer look before every fight.\n\n=== ROGUELIKE | Upgrades you can see | art: Happy Quokka\n- **Cards Upgraded** is its own pop-up: each card shows as it was, then glows and the upgrade **lands on the card** one after another.\n- Upgraded pulls in packs turn over as the plain card first, then get their upgrade and the **UPGRADED** tag.\n- Upgraded words and numbers are bright green with a **solid dark outline**, so they read on every card colour.\n\n=== ROGUELIKE | Choose your opponent | art: General Eadric of Valthorn\n- Pressing an opponent opens a **closer look**: their Leader card, every relic with what it does, and their deck. Then **Fight** or **Back**.\n- Opponent cards show relic icons only, in even rows, and their Leader upgrades are printed on the Leader card.\n- Long Endless runs no longer push screens off the edge: the screen **shrinks to fit**.\n\n=== CHANGES | Relics | art: Statue of Valor\n- **18 relics that did exactly the same as another** are gone; one of each remains. Leaders who started with one now start with the one that stayed, and runs in progress keep their relics.\n- **Armor has no number**: Bulwark Shield, Aegis of Dawn and Fortress Crown give plain Armor.\n- Results after a fight (upgrades, wagers, found packs, heals) are **pop-ups**, wager first.\n- The **Relics** button sits left of Compendium on every Roguelike screen; the header no longer lists relic icons. Esc, Start or the phone menu button opens the game menu.\n\n=== LOOKS | In the fight | art: Obsidian Horde Channeler\n- Your relics sit in **one column on the left** that scrolls when you have many.\n- **Fortune Teller's Eye** turns the top card of your deck face up on the deck itself.\n- The enemy's hand stays centred, however big it gets.\n- Enemy relics tell you what they do again when you hover them.",
       "at": 1796499764057
+    },
+    {
+      "version": "0.2.70",
+      "text": "**Spirit Masters 0.2.70** brings a wave of new keywords and effects, a new card in Walk It Off, and Roguelike changes to rerolls and bosses.\n\n=== NEW | New keywords | art: The Grin Reaper\n- **Last Breath**, **Foreshadow X**, **Stockpile**, **Archive** and **Overclock X** join the game, each with its own look on the board.\n- **Leech**: combat damage this card deals heals it, once the battle is over (so a Leech Spirit the battle destroys stays destroyed).\n- **Siphon**: combat damage this card deals heals its Leader.\n- **Meditate**: heal 2 damage from this card, and its next attack gets +2 ATK.\n\n=== NEW | New effects | art: Walk It Off\n- **Walk It Off** (BP01, 2 NRG Black): damage can't be healed until your next turn.\n- **Shock**: a Shock Counter that costs a player 1 NRG when that card attacks.\n- **-1 ATK Counters**: they cancel +1 ATK Counters one for one and have their own token on the board.\n- New effects: an opponent can't gain NRG from effects until your next turn, Spirits that can attack ready Spirits, turning off activated effects, and cards whose ATK and HP are doubled in the graveyard.\n\n=== CARDS | Card changes | art: Night Terror\n- **Fading Memories** leaves BP01. Decks that had it get replacements: Wicked Donation, Frankenmutt, Pillaging Skeleton and Black Magicat.\n- **Child** is no longer a class.\n- **Loony Llama**: \"ATK becomes 1\" now lasts, so doubling it afterwards makes 2.\n- Armor never shows a number: every grant gives one Armor.\n- Cards of every colour get their own **all-colour frame**.\n\n=== ROGUELIKE | Rerolls and bosses | art: Space Golem\n- Each reroll costs **15% more** than the last.\n- Choose from **three bosses**, and look out for the **Seal of Silence**.\n- Opponent choices never run off the screen.\n\n=== FIXES | Fixes | art: Tidal Lighthouse\n- **Blitz** and must-attack work for every seat in 3\u20134 player games.\n- The AI decides on Spells much faster.\n- The launch intro shows its card pictures again.\n- The AI makes better guard and Spell choices.\n\n=== CHANGES | Card Forge | art: Void Hatchling\n- For card makers: **Random Card**, **Random \u00d76** and **Mini-set** sit on a bar above the form, with a **Describe a card** box (\"a frog that steals NRG\").\n- Random cards use every effect in the editor and have at most one activated ability.",
+      "at": 1796806144092
     }
   ]
 }

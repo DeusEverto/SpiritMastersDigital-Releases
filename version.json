@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.70",
+  "latest_version": "0.2.71",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0015-0.2.70",
-      "version": "0.2.70",
-      "file": "0015-0.2.70.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.70/0015-0.2.70.pck",
-      "sha256": "dcf16de459dca0ba3529b20b825249b995c03b7f3e17b7adc5dd00e04f3f612e",
-      "size": 299273212,
+      "id": "0016-0.2.71",
+      "version": "0.2.71",
+      "file": "0016-0.2.71.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.71/0016-0.2.71.pck",
+      "sha256": "72650ee6d35a3bf724269d7d31240668f17000c428d49b0368fd729ff2617385",
+      "size": 334657628,
       "notes": ""
     }
   ],
@@ -207,6 +207,11 @@
       "version": "0.2.70",
       "text": "**Spirit Masters 0.2.70** brings a wave of new keywords and effects, a new card in Walk It Off, and Roguelike changes to rerolls and bosses.\n\n=== NEW | New keywords | art: The Grin Reaper\n- **Last Breath**, **Foreshadow X**, **Stockpile**, **Archive** and **Overclock X** join the game, each with its own look on the board.\n- **Leech**: combat damage this card deals heals it, once the battle is over (so a Leech Spirit the battle destroys stays destroyed).\n- **Siphon**: combat damage this card deals heals its Leader.\n- **Meditate**: heal 2 damage from this card, and its next attack gets +2 ATK.\n\n=== NEW | New effects | art: Walk It Off\n- **Walk It Off** (BP01, 2 NRG Black): damage can't be healed until your next turn.\n- **Shock**: a Shock Counter that costs a player 1 NRG when that card attacks.\n- **-1 ATK Counters**: they cancel +1 ATK Counters one for one and have their own token on the board.\n- New effects: an opponent can't gain NRG from effects until your next turn, Spirits that can attack ready Spirits, turning off activated effects, and cards whose ATK and HP are doubled in the graveyard.\n\n=== CARDS | Card changes | art: Night Terror\n- **Fading Memories** leaves BP01. Decks that had it get replacements: Wicked Donation, Frankenmutt, Pillaging Skeleton and Black Magicat.\n- **Child** is no longer a class.\n- **Loony Llama**: \"ATK becomes 1\" now lasts, so doubling it afterwards makes 2.\n- Armor never shows a number: every grant gives one Armor.\n- Cards of every colour get their own **all-colour frame**.\n\n=== ROGUELIKE | Rerolls and bosses | art: Space Golem\n- Each reroll costs **15% more** than the last.\n- Choose from **three bosses**, and look out for the **Seal of Silence**.\n- Opponent choices never run off the screen.\n\n=== FIXES | Fixes | art: Tidal Lighthouse\n- **Blitz** and must-attack work for every seat in 3\u20134 player games.\n- The AI decides on Spells much faster.\n- The launch intro shows its card pictures again.\n- The AI makes better guard and Spell choices.\n\n=== CHANGES | Card Forge | art: Void Hatchling\n- For card makers: **Random Card**, **Random \u00d76** and **Mini-set** sit on a bar above the form, with a **Describe a card** box (\"a frog that steals NRG\").\n- Random cards use every effect in the editor and have at most one activated ability.",
       "at": 1796806144092
+    },
+    {
+      "version": "0.2.71",
+      "text": "**Spirit Masters 0.2.71** adds a new card type, Relics, new ways to pay for abilities, and a way to help the AI learn from how you play. Roguelike relics are now called Treasures.\n\n=== NEW | Relics: a new card type | art: The Antler Throne\n- **Relics** are totems, rings, goblets and other prized objects. They play like Constructs but are their own card type.\n- Relics have their own **engraved frame** in every colour, every colour pair, Colorless and every colour.\n- **Tokens** can now be Spirits, Constructs, Equipment or Relics. Spirit tokens show ATK and HP on the Construct frame.\n\n=== ROGUELIKE | Relics are now Treasures | art: Grave of Archenvale\n- The Roguelike's relics are now called **Treasures**, so \"Relic\" always means the card type. Cursed relics are **cursed treasures**.\n- Nothing else changes: your runs, treasures and sets carry on as they were.\n\n=== NEW | New ability costs | art: Sir Gabriel the Strong\n- Abilities can now cost things like **exhausting your Leader** or another ready Spirit, **discarding** or **revealing** a card, putting cards on the **bottom of your deck**, **milling** yourself, removing **counters** or letting your opponent draw.\n- **Sir Gabriel the Strong** now asks you to exhaust another ready Spirit when he attacks: do it to double his ATK until your next turn.\n\n=== NEW | Help improve the AI | art: Maverick-9\n- Games against the AI can now help it learn. Once you have a few saved, the game asks whether to **upload them**. Nothing is sent unless you say yes.\n- Uploads hold the cards, choices and results of those games. Nothing personal.\n\n=== FIXES | Fixes | art: Tidal Lighthouse\n- Cards milled in the middle of a Spell land on the graveyard straight away.\n- **Walk It Off** stops healing again.",
+      "at": 1796866167822
     }
   ]
 }

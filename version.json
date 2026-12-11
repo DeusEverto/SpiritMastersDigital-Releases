@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.71",
+  "latest_version": "0.2.72",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0016-0.2.71",
-      "version": "0.2.71",
-      "file": "0016-0.2.71.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.71/0016-0.2.71.pck",
-      "sha256": "72650ee6d35a3bf724269d7d31240668f17000c428d49b0368fd729ff2617385",
-      "size": 334657628,
+      "id": "0017-0.2.72",
+      "version": "0.2.72",
+      "file": "0017-0.2.72.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.72/0017-0.2.72.pck",
+      "sha256": "59a3017ff098f45c0a1e39b36b727ed999eb19626a7a6ef80c180c2693f223cb",
+      "size": 335178172,
       "notes": ""
     }
   ],
@@ -212,6 +212,11 @@
       "version": "0.2.71",
       "text": "**Spirit Masters 0.2.71** adds a new card type, Relics, new ways to pay for abilities, and a way to help the AI learn from how you play. Roguelike relics are now called Treasures.\n\n=== NEW | Relics: a new card type | art: The Antler Throne\n- **Relics** are totems, rings, goblets and other prized objects. They play like Constructs but are their own card type.\n- Relics have their own **engraved frame** in every colour, every colour pair, Colorless and every colour.\n- **Tokens** can now be Spirits, Constructs, Equipment or Relics. Spirit tokens show ATK and HP on the Construct frame.\n\n=== ROGUELIKE | Relics are now Treasures | art: Grave of Archenvale\n- The Roguelike's relics are now called **Treasures**, so \"Relic\" always means the card type. Cursed relics are **cursed treasures**.\n- Nothing else changes: your runs, treasures and sets carry on as they were.\n\n=== NEW | New ability costs | art: Sir Gabriel the Strong\n- Abilities can now cost things like **exhausting your Leader** or another ready Spirit, **discarding** or **revealing** a card, putting cards on the **bottom of your deck**, **milling** yourself, removing **counters** or letting your opponent draw.\n- **Sir Gabriel the Strong** now asks you to exhaust another ready Spirit when he attacks: do it to double his ATK until your next turn.\n\n=== NEW | Help improve the AI | art: Maverick-9\n- Games against the AI can now help it learn. Once you have a few saved, the game asks whether to **upload them**. Nothing is sent unless you say yes.\n- Uploads hold the cards, choices and results of those games. Nothing personal.\n\n=== FIXES | Fixes | art: Tidal Lighthouse\n- Cards milled in the middle of a Spell land on the graveyard straight away.\n- **Walk It Off** stops healing again.",
       "at": 1796866167822
+    },
+    {
+      "version": "0.2.72",
+      "text": "**Spirit Masters 0.2.72** brings tag-team Roguelike runs: two players, one team, against two enemy decks at once. Play with an AI partner or a friend online.\n\n=== MODE | Roguelike tag team | art: Traveler & Companion\n- Start a **tag run** with an **AI partner**, or open a room and **invite a friend** online with a room code.\n- Each of you picks your own **Leader**. You share one **team HP**, one **coin purse** and your **Treasures**.\n- Each of you opens your own packs from a **shared card pool**. Your partner's cards are greyed out unless there are spare copies.\n- Every fight is **2v2** against two enemy decks. Each of you votes for an opponent, and in the shop **both of you press Buy**.\n- If one of you drops out, the run **waits until you're both back**, even in the middle of a fight.\n- Tag runs have their own **Ascensions** and count toward your progress like a solo run. You both get the full coins at the end.\n\n=== NEW | Chat with your partner | art: Night Terror\n- A **Chat** button on the Roguelike screens, the deck builder and the board lets you talk to your tag partner.\n- With a controller, pressing A on the message box opens a small **on-screen keyboard**.\n- Optional **tips** explain each step of a tag run the first time you see it. Press \"No more tips\" to turn them off.\n\n=== CHANGES | Nemesis | art: Pillaging Skeleton\n- The Nemesis deck can no longer have cards that **add cards to its hand**. **Pillaging Skeleton** is out of The Blight King's deck.\n\n=== FIXES | Fixes | art: Virus Injector\n- Equipment on an **opponent's Spirit** (like Virus Injector) now goes to **its owner's graveyard** when it breaks, not the graveyard of the Spirit's controller.\n- Online tag rooms only pair players on the **same game version**.",
+      "at": 1796956604698
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.55",
-  "latest_version": "0.2.74",
+  "latest_version": "0.2.75",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
   "patches": [
     {
-      "id": "0019-0.2.74",
-      "version": "0.2.74",
-      "file": "0019-0.2.74.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.74/0019-0.2.74.pck",
-      "sha256": "073fa6032eba11df6aa807794e6e5ea8abc1464a0234b73e4ddb3b79c632141f",
-      "size": 335628316,
+      "id": "0020-0.2.75",
+      "version": "0.2.75",
+      "file": "0020-0.2.75.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.75/0020-0.2.75.pck",
+      "sha256": "02f5bbdb488a55968ef348c9d022a474ca44589398cec7bcc755a624c23fad14",
+      "size": 336342812,
       "notes": ""
     }
   ],
@@ -217,6 +217,11 @@
       "version": "0.2.74",
       "text": "**Spirit Masters 0.2.74** brings tag-team Roguelike runs: two players, one team, against two enemy decks at once. Play with an AI partner or a friend online. This post covers 0.2.72, 0.2.73 and 0.2.74.\n\n=== MODE | Roguelike tag team | art: Traveler & Companion\n- Start a **tag run** with an **AI partner**, or open a room and **invite a friend** online with a room code.\n- Each of you picks your own **Leader**. You share one **team HP**, one **coin purse** and your **Treasures**.\n- Each of you opens your own packs from a **shared card pool**. Your partner's cards are greyed out unless there are spare copies.\n- Every fight is **2v2** against two enemy decks, and the ladder shows **both opponents** side by side. Each of you votes for an opponent, and in the shop **both of you press Buy**.\n- If one of you drops out, the run **waits until you're both back**, even in the middle of a fight.\n- Tag runs have their own **Ascensions** and count toward your progress like a solo run. You both get the full coins at the end.\n\n=== CHANGES | Clearer tag fights | art: The Grin Reaper\n- Each Leader's plate shows your **team's HP**, like **52 / 62 TEAM**, since both Leaders share it.\n- Players are called by their **Leader's name** everywhere, never \"Player 3\" or \"Team A\".\n- Beating the other team now shows **YOU WIN** and **Continue Run**.\n- When a player who isn't taking the turn **gains NRG**, the meter now moves against whoever's turn it is. If it crosses over, their turn ends.\n- The two enemies **split their attacks** between you and your partner instead of both going after you.\n- The 4-player table gives each seat **more room**, and your board companion stays in **your corner**, off the board.\n\n=== NEW | Chat with your partner | art: Night Terror\n- A **Chat** button on the Roguelike screens, the deck builder and the board lets you talk to your tag partner.\n- With a controller, pressing A on the message box opens a small **on-screen keyboard**.\n- Optional **tips** explain each step of a tag run the first time you see it. Press \"No more tips\" to turn them off.\n\n=== LOOKS | Treasures fuse | art: Grave of Archenvale\n- When a set's treasures fuse, they **swirl around the screen** and merge in a burst of light. The new treasure appears in the middle with what it does written under it.\n- In Tuning, the Leaders tab shows each starting treasure's **picture and effect** beside it.\n- A treasure's **Only for** is now picked from a list: card type, no-effect Spirits, rarity, colours, class or one card. It shows who it applies to in plain words.\n\n=== CHANGES | Nemesis | art: Pillaging Skeleton\n- The Nemesis deck can no longer have cards that **add cards to its hand**. **Pillaging Skeleton** is out of The Blight King's deck.\n\n=== FIXES | Fixes | art: Virus Injector\n- In a **tag fight**, the card you summoned could keep flying from your hand to the board while the enemy never took its turn. It now lands once and the fight goes on.\n- Animations that were already shown no longer replay when the board refreshes.\n- Equipment on an **opponent's Spirit** (like Virus Injector) now goes to **its owner's graveyard** when it breaks.\n- Online tag rooms only pair players on the **same game version**.",
       "at": 1796966500571
+    },
+    {
+      "version": "0.2.75",
+      "text": "**Spirit Masters 0.2.75** lets you pick a player or opponent with any card that targets one, gives Roguelike charms their own spot on the board, and makes Roguelike fights and Sealed, Draft and Cube events fully adjustable for the creators.\n\n=== NEW | Choose who it hits | art: Vex\n- Cards that target **a player** can now pick **anyone**, including you, in every mode.\n- Cards that target **an opponent** let you pick which one at a 3-4 player table.\n- While you're choosing, the 4-player table switches to the **All view** and the Leaders you can pick **glow**.\n- **Vex** now lets you choose which opponent it affects.\n\n=== CHANGES | Roguelike | art: Ralgar the Fierce\n- Your **charms** now sit in their own **CHARMS** tray under your Deck (beside your Void on phones), so they no longer move with your hand.\n- Charm pictures stay inside their round frames.\n- The early fights no longer use special **weak decks**. Each fight has its own opponent difficulty instead.\n- A **Random Leader** tile on the Leader pick screen.\n- Winning a **tag fight** now shows **Continue Run**.\n\n=== CHANGES | The board | art: Tidal Lighthouse\n- Your **hand** sits in the same place in every camera view.\n- Your **graveyard glows** when a card in it can be used from there.\n- In **2v2**, you can **guard with your teammate's Spirits**: when your Leader is attacked, a teammate's Spirit can step in and take the hit.\n- The **NRG meter names** no longer draw over menus and pop-ups.\n\n=== FIXES | Fixes | art: Paper Tiger\n- The turn banner no longer pops up while you're still deciding your **mulligan**.\n- Player **name labels** no longer show through the Pile.\n\n=== CREATORS | For creators | art: Space Golem\n- **Roguelike Tuning > Opponents** is one table with a column per fight. Set each fight's type, AI difficulty, HP, treasures, deck kind, strength and upgrades.\n- Runs can have **3 to 15 fights**, with mini-bosses and bosses anywhere. The last fight is always the final boss. The **Opponent Decks** tab follows the change.\n- A new **Sealed, Draft & Cube** window in Admin Tools sets the packs, pick and build timers, deck minimum, rounds for each player count and Cube packs. Saves go live to every player.\n- **Admin Tools** now shows its tools in two columns.",
+      "at": 1796982201200
     }
   ]
 }

@@ -1,19 +1,9 @@
 {
   "schema_version": 1,
-  "base_version": "0.2.55",
-  "latest_version": "0.2.75",
-  "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.55",
-  "patches": [
-    {
-      "id": "0020-0.2.75",
-      "version": "0.2.75",
-      "file": "0020-0.2.75.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.75/0020-0.2.75.pck",
-      "sha256": "02f5bbdb488a55968ef348c9d022a474ca44589398cec7bcc755a624c23fad14",
-      "size": 336342812,
-      "notes": ""
-    }
-  ],
+  "base_version": "0.2.76",
+  "latest_version": "0.2.76",
+  "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.76",
+  "patches": [],
   "android": {
     "base": "2",
     "latest_version": "0.2.17",
@@ -31,19 +21,19 @@
     ]
   },
   "full_release": {
-    "version": "0.2.55",
+    "version": "0.2.76",
     "files": [
       {
         "name": "SpiritMasters.exe",
-        "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.55/SpiritMasters.exe",
-        "sha256": "b70b90c0dbfe6d068f6a5718097d7d25ce21434de769bf1ecd090db3aff7ea50",
-        "size": 83433984
+        "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.76/SpiritMasters.exe",
+        "sha256": "5bb3e1bb69f0e5e883236e8b274a3cec702dfce2b58d50932bb6f2b16c9fa5bc",
+        "size": 77218816
       },
       {
         "name": "SpiritMasters.pck",
-        "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.55/SpiritMasters.pck",
-        "sha256": "e2fa96d23772031578ac0af3b1e1228f45c81a1ab2ac1f0d8b53fd8e7fe67fb0",
-        "size": 429547324
+        "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.76/SpiritMasters.pck",
+        "sha256": "0acf959db8a04a174cd8ad04d9703c81e30849b4610fb609c84263fae1b66546",
+        "size": 296560332
       }
     ]
   },
@@ -222,6 +212,11 @@
       "version": "0.2.75",
       "text": "**Spirit Masters 0.2.75** lets you pick a player or opponent with any card that targets one, gives Roguelike charms their own spot on the board, and makes Roguelike fights and Sealed, Draft and Cube events fully adjustable for the creators.\n\n=== NEW | Choose who it hits | art: Vex\n- Cards that target **a player** can now pick **anyone**, including you, in every mode.\n- Cards that target **an opponent** let you pick which one at a 3-4 player table.\n- While you're choosing, the 4-player table switches to the **All view** and the Leaders you can pick **glow**.\n- **Vex** now lets you choose which opponent it affects.\n\n=== CHANGES | Roguelike | art: Ralgar the Fierce\n- Your **charms** now sit in their own **CHARMS** tray under your Deck (beside your Void on phones), so they no longer move with your hand.\n- Charm pictures stay inside their round frames.\n- The early fights no longer use special **weak decks**. Each fight has its own opponent difficulty instead.\n- A **Random Leader** tile on the Leader pick screen.\n- Winning a **tag fight** now shows **Continue Run**.\n\n=== CHANGES | The board | art: Tidal Lighthouse\n- Your **hand** sits in the same place in every camera view.\n- Your **graveyard glows** when a card in it can be used from there.\n- In **2v2**, you can **guard with your teammate's Spirits**: when your Leader is attacked, a teammate's Spirit can step in and take the hit.\n- The **NRG meter names** no longer draw over menus and pop-ups.\n\n=== FIXES | Fixes | art: Paper Tiger\n- The turn banner no longer pops up while you're still deciding your **mulligan**.\n- Player **name labels** no longer show through the Pile.\n\n=== CREATORS | For creators | art: Space Golem\n- **Roguelike Tuning > Opponents** is one table with a column per fight. Set each fight's type, AI difficulty, HP, treasures, deck kind, strength and upgrades.\n- Runs can have **3 to 15 fights**, with mini-bosses and bosses anywhere. The last fight is always the final boss. The **Opponent Decks** tab follows the change.\n- A new **Sealed, Draft & Cube** window in Admin Tools sets the packs, pick and build timers, deck minimum, rounds for each player count and Cube packs. Saves go live to every player.\n- **Admin Tools** now shows its tools in two columns.",
       "at": 1796982201200
+    },
+    {
+      "version": "0.2.76",
+      "text": "**Spirit Masters 0.2.76** is a full update: high-quality card art, much sharper cards everywhere, and a new game engine underneath. This is a bigger download than usual, and your game installs it by itself.\n\n=== NEW | High-quality card art | art: Berserk Baboon\n- The first time you start this version, the game downloads **high-quality card art**: every picture, frame and card preview, about 145 MB.\n- You only download it **once**. After that, an update only fetches the pictures that are **new or changed**.\n- No connection, or in a hurry? Press **Play with standard art** and the download waits until next time.\n\n=== NEW | Trading and account levels | art: Traveling Merchant\n- **Trading**: trade cards with friends from their chat or profile (Friends > Trades for your offers). Unlocks at account level 5 with friends of 3+ days. Both sides must be worth about the same, and each trade costs trade tokens, earned 1 per game (up to 5 a day). Cards from packs and crafting can be traded, Shatterfoil Rares too.\n- **Account levels**: every finished game earns XP (more for a win). Your level shows as a badge on your avatar (and on friends' and lobby players' avatars), on the Progress screen and after each game. Surrendering, or finishing a game without playing a card, gives no XP or trade token; neither does a win because your opponent surrendered in the first few turns.\n- **Deck stats**: the Deck Editor shows how each saved deck has done: win rate, going first or second, by mode and opponent colour, its best cards and recent games. Synced with your account.\n- **First win of the day**: your first win each day, online or against the AI, pays 50 bonus coins.\n- **Redeem codes**: News has a Redeem code button for codes from the team (coins, packs, cards or cosmetics).\n\n=== NEW | Play vs AI, puzzles and new looks | art: Night Magician\n- **Play vs AI** now opens like the Sealed & Draft picker: four big picture cards, with new art for Practice Mode.\n- **Duel Puzzles**: solve official puzzles (set boards where you must find the winning play) or enter a puzzle code someone shared. Find them in **Play vs AI**.\n- New **Victory** and **Defeat** screens: the title slams in with light rays and embers when you win, or cracks and sinks into falling ash when you lose, over your Leader's art. Each has its own music.\n- New **table backgrounds**: the table now sits on a real surface - Tavern Oak, Tidewater Marble, Mossy Grove, Festival Tiles, Alchemist's Bench or Crypt Flagstones (Customize > Table background). Some move: marble ripples, fireflies, glowing circuits, drifting fog.\n- The Roguelike now has **6 save slots**, shown as slim card-shaped tiles (fits phones too).\n\n=== LOOKS | Sharper cards everywhere | art: Ravaging Wolf\n- Card text stays **crisp at any size and angle**: in your hand, the opening hand, on the table and in the deck builder.\n- Card art and frames **shrink smoothly** instead of going jagged.\n- Text boxes on the board now look like a **card's text box**, with the card's colour and name on top. Menus and windows get a matching frame that follows your theme and style.\n- When a card is targeting, the box under it shows only **the effect being used**.\n\n=== CHANGES | Changes | art: Willup the Witty Warrior\n- **Rampage, Surge, Recoup, Leech and Siphon** now go on **the Pile** when they trigger, like every other triggered ability. You see them activate, and they resolve in order.\n- In the Roguelike, **Random** keeps its pick a secret until the run starts.\n- In tag runs, your partner's **starting treasure** joins the team too. You and your partner can now pick the **same Leader**; if you both start with the same treasure, it is **raised one rarity** instead of doubled.\n- In 2v2, your **ally can guard for you**. You choose whether to **Allow** or **Refuse**, with a mouse or a controller.\n- In the pack screen, **Build your Deck** and **Back to the Shop** are now on the **right**.\n- Cards in the deck builder make sounds as you add and remove them.\n- 3 and 4-player games use the right **hand size**.\n- Text across the game is shorter and clearer, especially in the Roguelike.\n- **Nemesis** is taking a short break while it gets reworked. It will be back.\n\n=== FIXES | Fixes | art: Orc Marauder\n- The shop in a **tag run** could crash the game. It no longer does.\n- The AI now uses **Combat Focus** at the right time.\n- **Obsidian Skull** now gives +1 ATK only to **Black Goblin** Spirits. It was boosting every Black Spirit.\n- Keyword animations (Taunt, Scope, Armor, Rampage, Doom and the rest) and **Airborne** hovering now show on the **3 and 4-player table** too.\n- The Pile's banner now shows just the card and what its effect does (no more \"2 on the Pile\"), and destroy triggers like **Doom Cultist**'s show their ability text instead of a blank.\n- A trigger whose cost is exhausting its card (like **General Eadric**) no longer goes on the Pile while that card is already exhausted.\n- A card or Leader losing ATK twice in quick succession no longer stays **crooked and shrunk**.\n- Dropdown lists in the Card Forge are readable again under menu styles like **Gleam**.\n- **Build From Printed Text** now reads \"this combat\" (that one attack), \"can't be guarded\", and two things one card does joined by \"and\" \u2014 and an attack trigger's \"with 5 or less NRG\" now checks the Spirit being attacked.\n- The Pile shows a trigger's full condition (\"When this card attacks a Spirit with 5 or less NRG\"), and keywords a card gains together read as one: \"this card gains Overrun and Unguardable this combat.\"\n- On phones, the **Menu** button no longer covers the view buttons on the 4-player table.\n- On phones, one tap on a button no longer counts as two (the deck builder's **Filters** opened and shut at once), and a tap on a dropdown list no longer also presses what is under it.\n- Holding a deck in the deck picker on a phone now opens its options after **0.8 s** (was 1.5 s).\n- Online, while your opponent is choosing a target, you no longer see a false **\"No target\"** or get offered a guard.\n- A dice roll followed by reordering no longer stops the effect partway.\n- A Spirit whose control returns to its owner no longer keeps stale \"stolen\" marks.\n- **Withering Dread** now gives -2 ATK to **all** Spirits opponents control, as printed (it was asking for one Spirit), and The Blight King's deck keeps it again.\n- The promo printings of **Pillaging Skeleton**, **General Eadric** and **Sammy, Loyal Doggo** are back.\n- An AI-played **Vex** (or any \"target player\" card) now aims at its opponent, not itself.\n- On the **3 and 4-player table** (and tag runs), a card you drag from your hand stays full size and in front of your hand, so a short drag is enough to play it.\n- When an effect goes on **the Pile**, its text box now appears together with the card instead of just before it.\n- The startup screen's logo matches the game's: the emblem is the dot of the **i** in SPIRIT.\n- The old **Rebuilt PvP** button is gone from the Online menu (online play has replaced it).\n- **Blighted Arborian** (and any ability that only heals its own card) no longer goes on the Pile when the card has no damage to heal.\n- When the same lasting effect lands on a card more than once (like **Howling Wolf**), it shows as one charm marked **x2, x3...**, and its details show the full total (+3 ATK) instead of a row of the same icon.\n- The **Roguelike save slots** show the Leader's face instead of cutting it off (adjustable per Leader in Tuning > Leaders).\n- **Sealed and Draft's** \"Play PvP Match\" and Back buttons now go to the real Online screen, and your profile picture there no longer touches your name.\n- The old, unused online setup (the old PvP menu and its separate match relay) has been removed; online play is unchanged.\n- Roguelike save slots and the result screens now show the Leader's picture exactly as their Leader card shows it.\n- The game now runs on **Godot 4.8**.",
+      "at": 1797391895894
     }
   ]
 }

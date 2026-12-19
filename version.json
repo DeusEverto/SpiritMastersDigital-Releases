@@ -1,9 +1,19 @@
 {
   "schema_version": 1,
   "base_version": "0.2.77",
-  "latest_version": "0.2.77",
+  "latest_version": "0.2.78",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.77",
-  "patches": [],
+  "patches": [
+    {
+      "id": "0001-0.2.78",
+      "version": "0.2.78",
+      "file": "0001-0.2.78.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.78/0001-0.2.78.pck",
+      "sha256": "708d59b12bd4cc6c3d7be08931a73127fdab1f67d79a0c748933ed01a42f2df0",
+      "size": 299447772,
+      "notes": ""
+    }
+  ],
   "android": {
     "base": "2",
     "latest_version": "0.2.17",
@@ -222,6 +232,11 @@
       "version": "0.2.77",
       "text": "**Spirit Masters 0.2.77** is a full update: a new look for every menu, a Store to buy and spend coins, a rebuilt Progress screen, and Roguelike shops with themes. This is a bigger download than usual, and your game installs it by itself.\n\n=== NEW | The Store | art: Traveling Merchant\n- The Shop now has a **Store** with two tabs: **Buy Coins** and **Spend Coins**.\n- **Buy Coins** sells coin bundles from 400 to 14,000 coins, with bonus coins on the bigger ones. On Windows you pay on a secure checkout page in your browser; on phones you pay through Google Play.\n- Coins arrive on your account as soon as the payment goes through.\n\n=== LOOKS | A new look for the menus | art: Tidal Lighthouse\n- Every menu has a fresh look built around the **six Spirit colours**, and each screen has its own colour.\n- Screens no longer have big title banners. The **Main menu** button sits in the same place on every screen.\n- Pop-ups, the Deck Editor, Customize, Match Setup, Arcade, PvP, Sealed & Draft, Cube and the Roguelike screens all follow the new look.\n- Colours that mean something always show their **name** too.\n- Your menu themes and styles from Customize still apply.\n\n=== NEW | Progress screen | art: Space Golem\n- The **Progress** screen is rebuilt: dailies, weekly quests, achievements and your account level in one place.\n- Each challenge shows card art that matches it. A challenge about Blue cards shows a Blue card, and one about Dragons shows a Dragon.\n\n=== CHANGES | Roguelike shops | art: Ralgar the Fierce\n- The **shop opens after every fight**.\n- Before a fight, each opponent shows a **sneak peek**: one Treasure and the theme of the shop you get for beating them.\n- The shop's top row is **5 cards from that theme** (a colour, a keyword, a mechanic and more), and the second row is **5 random cards**.\n- **Edit Deck** moved to the top bar. **Reroll** and **Sell Treasures** sit together under the cards.\n\n=== CHANGES | Safer accounts | art: Vex\n- Too many wrong passwords in a row now pause sign-in on that account for a few minutes.\n- Sign-ups and password resets are limited, to stop spam accounts.\n\n=== CREATORS | For creators | art: Paper Tiger\n- **Admin Tools** is one full screen with grouped tools down the side and an overview of who's online, rewards to check and Google Play checks.\n- Roguelike shop themes are edited in **Tuning > Shop Themes**.",
       "at": 1797648805220
+    },
+    {
+      "version": "0.2.78",
+      "text": "**Spirit Masters 0.2.78** fixes the top buttons on several screens.\n\n=== FIXES | Fixes | art: Paper Tiger\n- The buttons along the top of **Match Setup** (Main menu, Last setup, Random match, Refresh decks) work again.\n- The **Deck Editor**'s top buttons (My Decks, New, Crafting, Deck code, Deck stats and the rest) work again.\n- The **Main menu** button and the **Sealed / Draft / Cube** tabs at the top of those screens work again.",
+      "at": 1797654506588
     }
   ]
 }

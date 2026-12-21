@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.77",
-  "latest_version": "0.2.79",
+  "latest_version": "0.2.80",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.77",
   "patches": [
     {
-      "id": "0002-0.2.79",
-      "version": "0.2.79",
-      "file": "0002-0.2.79.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.79/0002-0.2.79.pck",
-      "sha256": "c14055f26ae807ded23ba94a6a15f41d725fa313a071d810376e09496a264574",
-      "size": 3132508,
+      "id": "0003-0.2.80",
+      "version": "0.2.80",
+      "file": "0003-0.2.80.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.80/0003-0.2.80.pck",
+      "sha256": "f1e2fa0989fd0631c357cb798efa8652b1e5054685363fd29fe7a082a876e4ab",
+      "size": 3132396,
       "notes": ""
     }
   ],
@@ -242,6 +242,11 @@
       "version": "0.2.79",
       "text": "**Spirit Masters 0.2.79** adds account deletion and a birthday step at sign-up, punchier combat, and steadier Settings windows.\n\n=== NEW | Delete your account | art: Vex\n- **Account Settings** has a **Delete Account** button. It asks for your password and a final confirmation, then removes your account and its saves for good.\n- You can also delete your account from the web, without the game, at spirit-masters-server.onrender.com/delete-account.\n\n=== CHANGES | Birthday at sign-up | art: Puffy Penwing\n- Creating an account now asks for your **birthday**. Spirit Masters is for players **13 and older**.\n\n=== LOOKS | Punchier combat | art: Ralgar the Fierce\n- Hits sound like solid knocks now, and bigger hits land heavier.\n- Spells have their own whistle-and-chime sound when they hit.\n- Attack and hit animations were retuned to match.\n\n=== FIXES | Fixes | art: Tidal Lighthouse\n- **Settings** windows keep one size when you switch tabs instead of jumping around.\n\n=== CREATORS | For creators | art: Paper Tiger\n- Every admin tool now opens **inside the Admin window**: Card Editor, Look Studio, Sleeve Maker, Avatar Maker, Arcade Workshop, Limited Events and Roguelike Tuning. If you leave a tool with unsaved changes, it asks first.\n- **Roguelike Tuning** is reorganised.\n- The Card Editor's **Describe a card** box follows your words much more closely: \"a wolf that benefits from attacking\" makes wolves that get something when they attack. It understands keywords (\"flying\", \"last breath\"), costs (\"a 2-cost frog\", \"cheap\", \"big\"), stats (\"4/5\"), and shows which words it didn't use.",
       "at": 1797828259472
+    },
+    {
+      "version": "0.2.80",
+      "text": "**Spirit Masters 0.2.80** fixes the Roguelike treasure editor for creators.\n\n=== CREATORS | For creators | art: Paper Tiger\n- The **Treasures** editor in Roguelike Tuning fits inside the Admin window again. Effects sit on two lines, the fields stretch to fit, and \"Edit abilities in Card Editor\" is no longer cut off.\n- Long treasures (cursed ones, big sets) scroll inside the editor instead of running off the bottom.",
+      "at": 1797836640329
     }
   ]
 }

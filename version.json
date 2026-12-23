@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.77",
-  "latest_version": "0.2.80",
+  "latest_version": "0.2.81",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.77",
   "patches": [
     {
-      "id": "0003-0.2.80",
-      "version": "0.2.80",
-      "file": "0003-0.2.80.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.80/0003-0.2.80.pck",
-      "sha256": "f1e2fa0989fd0631c357cb798efa8652b1e5054685363fd29fe7a082a876e4ab",
-      "size": 3132396,
+      "id": "0004-0.2.81",
+      "version": "0.2.81",
+      "file": "0004-0.2.81.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.81/0004-0.2.81.pck",
+      "sha256": "9d8ca8a613df8befc4fc840e9f5463a74ab935acd3aa4c37b8fbc400355bdd2c",
+      "size": 9292588,
       "notes": ""
     }
   ],
@@ -247,6 +247,11 @@
       "version": "0.2.80",
       "text": "**Spirit Masters 0.2.80** fixes the Roguelike treasure editor for creators.\n\n=== CREATORS | For creators | art: Paper Tiger\n- The **Treasures** editor in Roguelike Tuning fits inside the Admin window again. Effects sit on two lines, the fields stretch to fit, and \"Edit abilities in Card Editor\" is no longer cut off.\n- Long treasures (cursed ones, big sets) scroll inside the editor instead of running off the bottom.",
       "at": 1797836640329
+    },
+    {
+      "version": "0.2.81",
+      "text": "**Spirit Masters 0.2.81** brings new sound effects, a warmer table, and a big round of fixes for 2-player Roguelike runs.\n\n=== NEW | New sounds | art: Starbrite\n- About 50 sound effects were replaced with **real recordings**: attacks, hits, explosions, equipping, drawing cards, spells, NRG and more.\n- You now **hear the turn change**.\n- Roguelike has new sounds for the shop, coins, rare pulls, events, fights, curses and resting.\n- The music **dips for a moment** under the biggest hits.\n\n=== LOOKS | A better-looking table | art: The Grin Reaper\n- **Warm light** falls across every table, and cards cast soft **shadows** on it.\n- When a spell is played, the rest of the table dims so the **spell stands out**.\n- When a Leader is destroyed, the loser's field and hand **crumble away** before the result. In 3-4 player games, that player's part of the table goes dim.\n\n=== CHANGES | 2-player Roguelike runs | art: Olivia & Titus - Friends Forever\n- **Shop at your own pace.** You both buy, sell, reroll and rest from the team's coins, and the shop closes once you've both left.\n- You **each** get one Leader upgrade and one card upgrade per shop.\n- Either of you can choose for events, curses and boss Treasures. The first choice counts.\n- Both players press **Ready** after picking a Leader.\n- The deck builder has a **Teammate's Deck** button, and your partner's pulls show up right away.\n\n=== FIXES | Fixes | art: Universal Archivist\n- **2v2 and 3-4 players:** many card effects ignored the third and fourth seats, so some of your partner's cards never triggered. They all work now.\n- **2v2 and 3-4 players:** choosing a card from any graveyard or the Void (Curious Kivvi) now offers every player's pile. The match could **freeze** when the only card was in the third or fourth player's.\n- A teammate's cards no longer count as your opponent's.\n- Your own Spirits' damage now counts for effects that ask for \"a Spirit dealt the damage\".\n- **Roguelike:** the curse screen shows its choices again. It could open with no buttons.\n- **Roguelike:** an upgraded card says \"Upgraded\" in the pack that gave you the upgrade, not a later one.",
+      "at": 1798011035034
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.77",
-  "latest_version": "0.2.82",
+  "latest_version": "0.2.83",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.77",
   "patches": [
     {
-      "id": "0005-0.2.82",
-      "version": "0.2.82",
-      "file": "0005-0.2.82.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.82/0005-0.2.82.pck",
-      "sha256": "9e6030fbe293ab1ad83942111819bbdf69c6c03829d1b2de2b1ead0f1cfb64ab",
-      "size": 30707484,
+      "id": "0006-0.2.83",
+      "version": "0.2.83",
+      "file": "0006-0.2.83.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.83/0006-0.2.83.pck",
+      "sha256": "9cf9a182f6ea637f10f129c3ffbe695dc85a9abcf99aabb36f514ef40ae61548",
+      "size": 30775900,
       "notes": ""
     }
   ],
@@ -257,6 +257,11 @@
       "version": "0.2.82",
       "text": "**Spirit Masters 0.2.82** rolls the dice for who goes first, rebuilds Card Crafting and the Shop, and gives 160 cards new flavor text.\n\n=== NEW | Roll for it | art: Fortune Teller\n- Every match that has to decide who goes first now **shows a dice roll**: Play vs AI, Arcade, Sealed, Draft, Cube, Roguelike, 3-4 players and online.\n- **New dice**, one for each player in their own color. Cards that roll use them too.\n- Match Setup starts on **Dice roll**. You can still choose to go first.\n\n=== LOOKS | Turns, phases and big hits | art: Tempest Dragosaur\n- A **banner names each turn and phase**: teal for yours, red for your opponent's, and each player's color at bigger tables.\n- **Heavy hits** on your Leader shake the table and flash the edge of the screen. Reduced motion turns this off.\n- ATK and HP sit clear of the card's edge, and the list of pending effects stays off the rest of the board.\n- Your own low-cost Spirits **land faster**.\n\n=== CHANGES | Crafting and the Shop | art: Traveling Merchant\n- **Card Crafting is all new**: your whole collection, a large picture of the card you pick, and pages instead of tiny rows.\n- In the Shop, each pack shows some of the **cards it can hold**.\n- When no lobbies are open, you can see **who's online** and matches to watch.\n- The game can **alert you when it's your turn** while you're in another window (Settings > Gameplay). PC only.\n\n=== CARDS | A little personality | art: Black Toad\n- **160 cards have flavor text** now. Some of it is even serious.\n- Clearer wording on more than 40 cards. They still work the same way.\n- Roguelike: the Healing Draught charm is now called **Healing Potion**.\n\n=== FIXES | Fixes | art: Universal Archivist\n- **Let go of a card anywhere** on the table to play it. Drop it back on your hand to keep it.\n- **3-4 players:** effects that last \"until your next turn\" now last until your next turn. They could end early.\n- **3-4 players and 2v2:** guarding for a teammate no longer asks you to pick the guard twice.\n- The AI no longer gets **stuck** when an effect has nothing left to target.\n- When you choose a player, their **Leaders light up**.\n- **Phones:** the Menu buttons no longer crowd the turn box.",
       "at": 1798103003033
+    },
+    {
+      "version": "0.2.83",
+      "text": "**Spirit Masters 0.2.83** opens the Campaign: a story told through duels, on its own tile on the main menu.\n\n=== NEW | The Campaign | art: Zog, the Enforcer\n- The Spirits in the cards are waking up, and doors are opening all over town. **Find out why**, one duel at a time.\n- Pick **one of six Leaders** with a starting deck, then win packs to make it stronger. Campaign cards stay in the Campaign.\n- Follow the **six color paths** in any order. Expect more than 1v1 duels: free-for-alls, partners and best-of-three matches.\n- Explore the **town map** between duels. Talk to people, look around, and you might find a hidden card.\n- Your progress is **saved to your account**, so you can go on with it on PC or phone.\n- It's brand new. Tell us what you think with **Menu > Feedback**.\n\n=== LOOKS | A simpler main menu | art: Lumi, Beloved by Winter\n- **PC and phone now have the same main menu**, with a big tile for each way to play.\n- The new **Menu** button has Settings, Feedback and Quit. Esc opens it too, and so does Back on a phone.\n- **Customize** and **Progress** are now in your profile: click your name in the top right.\n- Your **coins** open Progress too, and show a red mark when you have a reward to claim.\n\n=== FIXES | Fixes | art: Universal Archivist\n- **Phones:** your profile always fits on the screen, with Close in reach.\n- Profile stats show **which tab is open**.",
+      "at": 1798132249793
     }
   ]
 }

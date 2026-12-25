@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.77",
-  "latest_version": "0.2.83",
+  "latest_version": "0.2.84",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.77",
   "patches": [
     {
-      "id": "0006-0.2.83",
-      "version": "0.2.83",
-      "file": "0006-0.2.83.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.83/0006-0.2.83.pck",
-      "sha256": "9cf9a182f6ea637f10f129c3ffbe695dc85a9abcf99aabb36f514ef40ae61548",
-      "size": 30775900,
+      "id": "0007-0.2.84",
+      "version": "0.2.84",
+      "file": "0007-0.2.84.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.84/0007-0.2.84.pck",
+      "sha256": "b51014415724f9e2a0225e3a1d1a3f93dfcb4e066971c569bdc2022ad68b467e",
+      "size": 32582572,
       "notes": ""
     }
   ],
@@ -262,6 +262,11 @@
       "version": "0.2.83",
       "text": "**Spirit Masters 0.2.83** opens the Campaign: a story told through duels, on its own tile on the main menu.\n\n=== NEW | The Campaign | art: Zog, the Enforcer\n- The Spirits in the cards are waking up, and doors are opening all over town. **Find out why**, one duel at a time.\n- Pick **one of six Leaders** with a starting deck, then win packs to make it stronger. Campaign cards stay in the Campaign.\n- Follow the **six color paths** in any order. Expect more than 1v1 duels: free-for-alls, partners and best-of-three matches.\n- Explore the **town map** between duels. Talk to people, look around, and you might find a hidden card.\n- Your progress is **saved to your account**, so you can go on with it on PC or phone.\n- It's brand new. Tell us what you think with **Menu > Feedback**.\n\n=== LOOKS | A simpler main menu | art: Lumi, Beloved by Winter\n- **PC and phone now have the same main menu**, with a big tile for each way to play.\n- The new **Menu** button has Settings, Feedback and Quit. Esc opens it too, and so does Back on a phone.\n- **Customize** and **Progress** are now in your profile: click your name in the top right.\n- Your **coins** open Progress too, and show a red mark when you have a reward to claim.\n\n=== FIXES | Fixes | art: Universal Archivist\n- **Phones:** your profile always fits on the screen, with Close in reach.\n- Profile stats show **which tab is open**.",
       "at": 1798132249793
+    },
+    {
+      "version": "0.2.84",
+      "text": "**Spirit Masters 0.2.84** makes matches smoother and easier to follow, with a new look for every window that opens during a match.\n\n=== LOOKS | New match windows | art: Night Magician\n- **Every window in a match has a new look**: triggered abilities, choosing cards, piles, graveyards, best-of-three and more.\n- They follow the **menu theme** you picked, on PC and phone.\n- Choosing a number is now **one click**, with a button for each number.\n\n=== CHANGES | Easier to follow | art: Universal Archivist\n- See when the AI is **thinking**.\n- Pick a card you can't target and the game **tells you why**.\n- When you're attacked, the game says **who is attacking what** and what you can press.\n- If a Spirit has to attack, **pick what it attacks on the board**.\n\n=== NEW | Send your replays | art: Voracious Komodo\n- Send a replay to a friend **right from the result screen**. They can press Watch in the chat message.\n- **Long games** can be sent now too.\n- You can now **report a problem** from inside the Campaign.\n\n=== FIXES | Smoother and fixed | art: Walk It Off\n- **Much smoother matches** when the board is crowded, most of all with 3 or 4 players.\n- Matches use **less memory**.\n- In 3 and 4 player games, every player can use their **Leader's targeted ability**.\n- Fixed **Ring of Restoration**, **Undertow**, **Shadow Imp**, **Walk It Off** and **Lorgana, Captain of the Dreadspire**.",
+      "at": 1798192857041
     }
   ]
 }

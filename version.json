@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.77",
-  "latest_version": "0.2.84",
+  "latest_version": "0.2.85",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.77",
   "patches": [
     {
-      "id": "0007-0.2.84",
-      "version": "0.2.84",
-      "file": "0007-0.2.84.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.84/0007-0.2.84.pck",
-      "sha256": "b51014415724f9e2a0225e3a1d1a3f93dfcb4e066971c569bdc2022ad68b467e",
-      "size": 32582572,
+      "id": "0008-0.2.85",
+      "version": "0.2.85",
+      "file": "0008-0.2.85.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.85/0008-0.2.85.pck",
+      "sha256": "0e8c7284faffeb11c34d7a0feab1a785fe846223fc54a2cd3d1c225da5ac83fe",
+      "size": 32762764,
       "notes": ""
     }
   ],
@@ -267,6 +267,11 @@
       "version": "0.2.84",
       "text": "**Spirit Masters 0.2.84** makes matches smoother and easier to follow, with a new look for every window that opens during a match.\n\n=== LOOKS | New match windows | art: Night Magician\n- **Every window in a match has a new look**: triggered abilities, choosing cards, piles, graveyards, best-of-three and more.\n- They follow the **menu theme** you picked, on PC and phone.\n- Choosing a number is now **one click**, with a button for each number.\n\n=== CHANGES | Easier to follow | art: Universal Archivist\n- See when the AI is **thinking**.\n- Pick a card you can't target and the game **tells you why**.\n- When you're attacked, the game says **who is attacking what** and what you can press.\n- If a Spirit has to attack, **pick what it attacks on the board**.\n\n=== NEW | Send your replays | art: Voracious Komodo\n- Send a replay to a friend **right from the result screen**. They can press Watch in the chat message.\n- **Long games** can be sent now too.\n- You can now **report a problem** from inside the Campaign.\n\n=== FIXES | Smoother and fixed | art: Walk It Off\n- **Much smoother matches** when the board is crowded, most of all with 3 or 4 players.\n- Matches use **less memory**.\n- In 3 and 4 player games, every player can use their **Leader's targeted ability**.\n- Fixed **Ring of Restoration**, **Undertow**, **Shadow Imp**, **Walk It Off** and **Lorgana, Captain of the Dreadspire**.",
       "at": 1798192857041
+    },
+    {
+      "version": "0.2.85",
+      "text": "**Spirit Masters 0.2.85** connects the game to spiritmasterstcg.com and gives campaigns their own page.\n\n=== ONLINE | The game and the website | art: Coastal Courier\n- **Link your accounts:** open your profile on spiritmasterstcg.com and press \"Link my game account\" to get a code. In the game, open News, press **Redeem code** and type it in.\n- **Send decks both ways** from the website's Deck Builder, with \"Send to game\" and \"Get from game\". A deck always arrives as a new copy, so nothing you have is replaced.\n- See **your game collection** on the website.\n- **Menu > Website** opens the rules, the Deck Builder and public decks.\n\n=== CHANGES | Also in this update | art: Zog, the Enforcer\n- Campaign now opens **a list of campaigns** that shows how far you are in each one.\n- **The Six Doors** is the first. More are on the way.\n- **Deep-Dwelling Mosasaur**'s name is now spelled correctly.\n- **Unexpected Rogue Train** has new art.",
+      "at": 1798230934335
     }
   ]
 }

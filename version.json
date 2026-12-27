@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.77",
-  "latest_version": "0.2.85",
+  "latest_version": "0.2.86",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.77",
   "patches": [
     {
-      "id": "0008-0.2.85",
-      "version": "0.2.85",
-      "file": "0008-0.2.85.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.85/0008-0.2.85.pck",
-      "sha256": "0e8c7284faffeb11c34d7a0feab1a785fe846223fc54a2cd3d1c225da5ac83fe",
-      "size": 32762764,
+      "id": "0009-0.2.86",
+      "version": "0.2.86",
+      "file": "0009-0.2.86.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.86/0009-0.2.86.pck",
+      "sha256": "3ca9a6eb8408ea00b7a1a8d68510714628931096d6444fc0551b818fc055f201",
+      "size": 47563516,
       "notes": ""
     }
   ],
@@ -272,6 +272,11 @@
       "version": "0.2.85",
       "text": "**Spirit Masters 0.2.85** connects the game to spiritmasterstcg.com and gives campaigns their own page.\n\n=== ONLINE | The game and the website | art: Coastal Courier\n- **Link your accounts:** open your profile on spiritmasterstcg.com and press \"Link my game account\" to get a code. In the game, open News, press **Redeem code** and type it in.\n- **Send decks both ways** from the website's Deck Builder, with \"Send to game\" and \"Get from game\". A deck always arrives as a new copy, so nothing you have is replaced.\n- See **your game collection** on the website.\n- **Menu > Website** opens the rules, the Deck Builder and public decks.\n\n=== CHANGES | Also in this update | art: Zog, the Enforcer\n- Campaign now opens **a list of campaigns** that shows how far you are in each one.\n- **The Six Doors** is the first. More are on the way.\n- **Deep-Dwelling Mosasaur**'s name is now spelled correctly.\n- **Unexpected Rogue Train** has new art.",
       "at": 1798230934335
+    },
+    {
+      "version": "0.2.86",
+      "text": "**Spirit Masters 0.2.86** has a new opening, a newly painted town for the Campaign and named starter decks.\n\n=== NEW | A new opening | art: Arcturus the Icebreaker\n- The game now opens with **six flames**, one for each color, with Spirits and Leaders from the cards. Press any key or tap to skip it.\n- **First time playing?** The game now offers the tutorial right away.\n\n=== CAMPAIGN | The town, repainted | art: Wild Elephant\n- **The Six Doors** has a brand new town map.\n- There are **six new places to look around**: the arena, the farm, the watermill, two mines and the market stalls.\n- On phones, people around town show as just their face, so the map is easier to read.\n\n=== DECKS | Starter decks have names | art: Black Magicat\n- **Rising Tide** (Blue), **Dungeon Crawl** (Red), **Call of the Wild** (Green), **Witching Hour** (Black), **First Contact** (Purple) and **Cute but Deadly** (Yellow).\n- Long deck names are now shown in full.\n\n=== CHANGES | Also in this update | art: Fishing Rod\n- Turn and phase banners stay up a little longer, so they're easier to read.\n- Leaving the PvP screen now stops your Ranked search, so nobody ends up waiting for a player who left.\n- **Eraser Gun** and **Fishing Rod** have new art.",
+      "at": 1798359853975
     }
   ]
 }

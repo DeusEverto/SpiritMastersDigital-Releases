@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.77",
-  "latest_version": "0.2.86",
+  "latest_version": "0.2.87",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.77",
   "patches": [
     {
-      "id": "0009-0.2.86",
-      "version": "0.2.86",
-      "file": "0009-0.2.86.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.86/0009-0.2.86.pck",
-      "sha256": "3ca9a6eb8408ea00b7a1a8d68510714628931096d6444fc0551b818fc055f201",
-      "size": 47563516,
+      "id": "0010-0.2.87",
+      "version": "0.2.87",
+      "file": "0010-0.2.87.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.87/0010-0.2.87.pck",
+      "sha256": "27bb860faf62c2d6863e8f90a8572b67de4d4c483500768976319c51be6e23a4",
+      "size": 51567612,
       "notes": ""
     }
   ],
@@ -277,6 +277,11 @@
       "version": "0.2.86",
       "text": "**Spirit Masters 0.2.86** has a new opening, a newly painted town for the Campaign and named starter decks.\n\n=== NEW | A new opening | art: Arcturus the Icebreaker\n- The game now opens with **six flames**, one for each color, with Spirits and Leaders from the cards. Press any key or tap to skip it.\n- **First time playing?** The game now offers the tutorial right away.\n\n=== CAMPAIGN | The town, repainted | art: Wild Elephant\n- **The Six Doors** has a brand new town map.\n- There are **six new places to look around**: the arena, the farm, the watermill, two mines and the market stalls.\n- On phones, people around town show as just their face, so the map is easier to read.\n\n=== DECKS | Starter decks have names | art: Black Magicat\n- **Rising Tide** (Blue), **Dungeon Crawl** (Red), **Call of the Wild** (Green), **Witching Hour** (Black), **First Contact** (Purple) and **Cute but Deadly** (Yellow).\n- Long deck names are now shown in full.\n\n=== CHANGES | Also in this update | art: Fishing Rod\n- Turn and phase banners stay up a little longer, so they're easier to read.\n- Leaving the PvP screen now stops your Ranked search, so nobody ends up waiting for a player who left.\n- **Eraser Gun** and **Fishing Rod** have new art.",
       "at": 1798359853975
+    },
+    {
+      "version": "0.2.87",
+      "text": "**Spirit Masters 0.2.87** adds four new cards, coins for feats in the Roguelike, and lets you target Equipment while it's worn.\n\n=== CARDS | Four new cards | art: Reef Recruiter\n- **Reef Recruiter**, **Velori Spearman** and **Big Puffer** (Blue) and **Cybertech Soldier** (Purple) join the game.\n- They take the places of Swiftfin Seahorse, Seline, Frostveil Mentor and Chronoworm. Decks with those cards now have the new ones.\n- **Universal Archivist** now costs 3 NRG and has 1 ATK and 2 HP. **Swordsman of Emberwood** is now a Goblin Warrior.\n\n=== RULES | Hit the Equipment, not the Spirit | art: Dismantle\n- **Equipment can be targeted while a Spirit is wearing it.** Dismantle, Gust of Wind, Scorch and any other effect that could take an Equipment can now pick it right off its wearer.\n- It glows when you can choose it. Press the part that sticks out from under the Spirit.\n- **With 3 or 4 players, your Spells can reach anyone's cards**, not only the opponent across from you. The view shows the whole table while you choose.\n\n=== ROGUELIKE | Coins for feats | art: Trash Panda\n- Winning a fight now pays extra coins for **24 feats**, like big hits, quick wins and close calls. A list after each fight shows where every coin came from.\n- Fights that go on past turn 30 pay a little less each turn.\n\n=== FIXES | Also in this update | art: Swordsman of Emberwood\n- Matches with 3 or 4 players no longer freeze when a card you summon also ends your turn.\n- Effects that reveal or look at cards now wait for you to finish choosing before the rest of the card happens.\n- When several effects limit the same Spirit, each one now ends when it should.\n- Online, the card you draw no longer appears before the Draw Phase banner.",
+      "at": 1798458604443
     }
   ]
 }

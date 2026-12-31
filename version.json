@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "base_version": "0.2.77",
-  "latest_version": "0.2.87",
+  "latest_version": "0.2.88",
   "full_release_url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/tag/v0.2.77",
   "patches": [
     {
-      "id": "0010-0.2.87",
-      "version": "0.2.87",
-      "file": "0010-0.2.87.pck",
-      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.87/0010-0.2.87.pck",
-      "sha256": "27bb860faf62c2d6863e8f90a8572b67de4d4c483500768976319c51be6e23a4",
-      "size": 51567612,
+      "id": "0011-0.2.88",
+      "version": "0.2.88",
+      "file": "0011-0.2.88.pck",
+      "url": "https://github.com/DeusEverto/SpiritMastersDigital-Releases/releases/download/v0.2.88/0011-0.2.88.pck",
+      "sha256": "72562df4b65ac48e4f7f53a218801d244bd21579d5b3dc26493c62b8c0d54aa7",
+      "size": 60549708,
       "notes": ""
     }
   ],
@@ -282,6 +282,11 @@
       "version": "0.2.87",
       "text": "**Spirit Masters 0.2.87** adds four new cards, coins for feats in the Roguelike, and lets you target Equipment while it's worn.\n\n=== CARDS | Four new cards | art: Reef Recruiter\n- **Reef Recruiter**, **Velori Spearman** and **Big Puffer** (Blue) and **Cybertech Soldier** (Purple) join the game.\n- They take the places of Swiftfin Seahorse, Seline, Frostveil Mentor and Chronoworm. Decks with those cards now have the new ones.\n- **Universal Archivist** now costs 3 NRG and has 1 ATK and 2 HP. **Swordsman of Emberwood** is now a Goblin Warrior.\n\n=== RULES | Hit the Equipment, not the Spirit | art: Dismantle\n- **Equipment can be targeted while a Spirit is wearing it.** Dismantle, Gust of Wind, Scorch and any other effect that could take an Equipment can now pick it right off its wearer.\n- It glows when you can choose it. Press the part that sticks out from under the Spirit.\n- **With 3 or 4 players, your Spells can reach anyone's cards**, not only the opponent across from you. The view shows the whole table while you choose.\n\n=== ROGUELIKE | Coins for feats | art: Trash Panda\n- Winning a fight now pays extra coins for **24 feats**, like big hits, quick wins and close calls. A list after each fight shows where every coin came from.\n- Fights that go on past turn 30 pay a little less each turn.\n\n=== FIXES | Also in this update | art: Swordsman of Emberwood\n- Matches with 3 or 4 players no longer freeze when a card you summon also ends your turn.\n- Effects that reveal or look at cards now wait for you to finish choosing before the rest of the card happens.\n- When several effects limit the same Spirit, each one now ends when it should.\n- Online, the card you draw no longer appears before the Draw Phase banner.",
       "at": 1798458604443
+    },
+    {
+      "version": "0.2.88",
+      "text": "**Spirit Masters 0.2.88** adds six new companions that react to your duel, gives every Roguelike Leader two starting sets, and tidies up the deck editor, the shop and more.\n\n=== NEW | Six new companions | art: Silly Goose\n- **Pippin the Pup**, **Mystic Mutt**, **Silly Goose**, **Shadow Imp**, **Butterfly Dragon** and **Mecha-Blaster Dragon** can now sit beside your board.\n- **Companions react now.** Click yours to see what it does, and watch it cheer, flinch or nod off as the duel goes on.\n\n=== ROGUELIKE | Two starting sets per Leader | art: Trash Panda\n- Each Leader now has **two sets** to choose from, each with its own Treasure and starting cards.\n- The shop is easier to read: bigger cards, and all upgrades in one place.\n- The card reward now waits for you to press **Spin**.\n- The wager no longer covers the End Turn button.\n\n=== CHANGES | Less waiting, less clutter | art: Frog Lee, the Orange Hurricane\n- **Hold to Speed Up:** hold the button on the AI's turn to play it three times as fast.\n- **Putting things in order** now shows the cards. Click them in the order you want.\n- The **deck editor** fits more cards on screen, and its menu is down to five buttons.\n- **Progress is now Rewards**, with whatever you're closest to finishing at the top. Ranked, Stats and Replays are in your profile.\n- **Saved looks** in Customize: save everything you have on, and switch back to it with one click.\n- Turn and phase changes now have a sound.\n\n=== CARDS | Card changes | art: Frosty Caretaker\n- **Raath Tuul, Lorgana's Quartermaster** is now 4 ATK / 6 HP with a new ability that stops a Spirit from guarding.\n- **Frosty Caretaker** can heal any other Spirit, not just yours.\n- Medic and Recoup from more than one source now **add together**.\n\n=== FIXES | Also in this update | art: Franklin the Stoneshell\n- **Gatekeep** now works every time.\n- Many keywords and effects that sometimes did nothing, or hit the wrong card, now do what the card says.\n- With 3 or 4 players, effects no longer treat your teammate as an opponent.\n- ATK counters now show on Leaders.",
+      "at": 1798703174544
     }
   ]
 }
